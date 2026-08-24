@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111A2B">
+<title>Şeyma Aktaş — Psikolojik Danışman | PDR Rehberi</title>
+<meta name="description" content="Rehberlik ve Psikolojik Danışmanlık bölümünü değerlendirenler için kaynaklı, güncel ve tarihlendirilmiş bir rehber. 16 yazı, kariyer haritası, unvan karşılaştırması ve karar destek aracı.">
+<meta property="og:title" content="Şeyma Aktaş — Psikolojik Danışman | PDR Rehberi">
+<meta property="og:description" content="PDR'yi seçmeden önce okunması gereken sayfa.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&display=swap" rel="stylesheet">
+<style>
+
+/* ============================================================
+   Şeyma Aktaş — PDR Rehberi
+   Üst yatay menü + editoryal blog düzeni
+   ============================================================ */
+:root{
+  --paper:#FFFFFF;
+  --paper-2:#F6F7F9;
+  --paper-3:#EDEFF3;
+  --ink:#111A2B;
+  --ink-2:#2B3850;
+  --body:#46536B;
+  --muted:#6E7C93;
+  --line:#E2E6EC;
+  --line-2:#C9D0DB;
+
+  --brand:#12467E;
+  --brand-2:#1B5FA8;
+  --brand-soft:#EBF2FA;
+  --brand-line:#C5DAF0;
+  --gold:#8F6414;
+  --gold-soft:#FBF4E6;
+
+  --ok:#106B4E;
+  --ok-soft:#E9F5F0;
+  --warn:#96461A;
+  --warn-soft:#FCF2EA;
+  --danger:#9E2A25;
+  --danger-soft:#FBEDEC;
+
+  --ui:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --txt:"Source Serif 4",Georgia,"Times New Roman",serif;
+
+  --r:8px; --r-lg:14px;
+  --sh:0 1px 2px rgba(17,26,43,.06);
+  --sh-md:0 6px 20px -8px rgba(17,26,43,.22);
+  --sh-lg:0 20px 48px -20px rgba(17,26,43,.35);
+  --wrap:1240px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--body);font-family:var(--txt);font-size:18px;line-height:1.72;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2);text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+h1,h2,h3,h4{font-family:var(--ui);color:var(--ink);margin:0 0 .5em;line-height:1.2;font-weight:800;letter-spacing:-.024em}
+h1{font-size:clamp(2rem,3.8vw,3rem);line-height:1.12}
+h2{font-size:clamp(1.45rem,2.4vw,1.95rem);margin-top:0}
+h3{font-size:1.18rem;font-weight:700;letter-spacing:-.014em}
+h4{font-size:1rem;font-weight:700}
+p{margin:0 0 1.1em}
+p:last-child{margin-bottom:0}
+strong{font-weight:600;color:var(--ink-2)}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+@media (max-width:640px){.wrap{padding:0 20px}}
+
+/* ---------- Üst bant ---------- */
+.utility{background:var(--ink);color:#9FADC4;font-family:var(--ui);font-size:.78rem;font-weight:500}
+.utility__in{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:9px 0;flex-wrap:wrap}
+.utility a{color:#D6E1F0;display:inline-flex;align-items:center;gap:7px}
+.utility a:hover{color:#fff;text-decoration:none}
+@media (max-width:720px){.utility__note{display:none}}
+
+/* ---------- Başlık ---------- */
+.hdr{position:sticky;top:0;z-index:70;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hdr__in{display:flex;align-items:center;gap:28px;min-height:82px}
+.logo{display:flex;align-items:center;gap:13px}
+.logo:hover{text-decoration:none}
+.logo__m{width:44px;height:44px;flex:none;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.logo__n{display:block;font-family:var(--ui);font-weight:800;font-size:1.08rem;color:var(--ink);letter-spacing:-.022em;line-height:1.1}
+.logo__r{display:block;font-family:var(--ui);font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+
+.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav > a,.nav__btn{
+  font-family:var(--ui);font-size:.9rem;font-weight:600;color:var(--ink-2);
+  padding:10px 14px;border-radius:var(--r);border:0;background:none;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.nav > a:hover,.nav__btn:hover{background:var(--paper-2);color:var(--brand);text-decoration:none}
+.nav > a.is-active,.nav__item.is-active > .nav__btn{color:var(--brand);background:var(--brand-soft)}
+.nav__item{position:relative}
+.nav__menu{
+  position:absolute;top:calc(100% + 10px);left:0;min-width:280px;background:#fff;
+  border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-lg);padding:8px;
+  opacity:0;visibility:hidden;transform:translateY(-6px);transition:.16s;z-index:80;
+}
+.nav__item.is-open .nav__menu{opacity:1;visibility:visible;transform:none}
+.nav__menu a{display:block;padding:11px 14px;border-radius:var(--r);font-family:var(--ui);font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.nav__menu a small{display:block;font-weight:500;font-size:.78rem;color:var(--muted);margin-top:2px}
+.nav__menu a:hover{background:var(--paper-2);color:var(--brand);text-decoration:none}
+.nav__menu a.is-active{background:var(--brand-soft);color:var(--brand)}
+.hdr .btn{margin-left:10px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line-2);border-radius:var(--r);background:#fff;cursor:pointer;place-items:center;color:var(--ink)}
+@media (max-width:1080px){
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+       flex-direction:column;align-items:stretch;padding:12px;gap:2px;box-shadow:var(--sh-md);max-height:78vh;overflow:auto}
+  .nav.is-open{display:flex}
+  .nav > a,.nav__btn{width:100%;justify-content:space-between;padding:14px 16px;font-size:.98rem}
+  .nav__menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;
+             border-left:2px solid var(--line);border-radius:0;margin:2px 0 6px 18px;padding:0;display:none}
+  .nav__item.is-open .nav__menu{display:block}
+  .hdr .btn{display:none}
+  .burger{display:grid}
+}
+
+/* ---------- Butonlar ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:var(--ui);font-size:.9rem;font-weight:700;padding:13px 24px;border-radius:var(--r);
+  background:var(--brand);color:#fff;border:1.5px solid var(--brand);cursor:pointer;transition:.16s;white-space:nowrap;
+}
+.btn:hover{background:var(--brand-2);border-color:var(--brand-2);color:#fff;text-decoration:none}
+.btn--ghost{background:#fff;color:var(--brand);border-color:var(--line-2)}
+.btn--ghost:hover{background:var(--brand-soft);border-color:var(--brand-line);color:var(--brand)}
+.btn--light{background:#fff;color:var(--ink);border-color:#fff}
+.btn--light:hover{background:var(--paper-2);border-color:var(--paper-2);color:var(--ink)}
+.btn--outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn--outline-light:hover{background:#fff;color:var(--ink);border-color:#fff}
+.btn--sm{padding:9px 16px;font-size:.82rem}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+
+/* ---------- Etiketler ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.eyebrow::before{content:"";width:20px;height:2px;background:var(--gold);border-radius:2px}
+.eyebrow--light{color:#E6C173}
+.eyebrow--light::before{background:#E6C173}
+.badge{display:inline-block;font-family:var(--ui);font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:4px;background:var(--paper-3);color:#5A6880;border:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+.badge--k{background:var(--ok-soft);color:var(--ok);border-color:#C4E3D8}
+.badge--v{background:var(--warn-soft);color:var(--warn);border-color:#EFD8C6}
+.lede{font-size:1.16rem;line-height:1.65;color:var(--ink-2)}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--ink);color:#fff;overflow:hidden}
+.hero__grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:stretch;min-height:540px}
+.hero__col{display:flex;align-items:center;padding-left:max(28px,calc((100vw - 1240px)/2));padding-right:56px}
+.hero__in{max-width:620px;padding:92px 0}
+.hero__ph{position:relative;overflow:hidden;background:#0B1220}
+.hero__ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hero__ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,26,43,.55) 0%,rgba(17,26,43,.12) 22%,rgba(17,26,43,0) 46%)}
+.hero h1{color:#fff;font-size:clamp(2.1rem,3.6vw,3.2rem);margin-bottom:.4em}
+.hero p{color:#CBD6E6;font-size:1.14rem;max-width:52ch}
+@media (max-width:1000px){
+  .hero__grid{grid-template-columns:1fr;min-height:0}
+  .hero__col{padding:0 28px}
+  .hero__in{padding:64px 0 56px;max-width:none}
+  .hero__ph{aspect-ratio:16/9}
+  .hero__ph::after{background:linear-gradient(0deg,rgba(17,26,43,.45),rgba(17,26,43,0) 40%)}
+}
+@media (max-width:640px){.hero__col{padding:0 20px}}
+
+/* ---------- Rakam şeridi ---------- */
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#fff;box-shadow:var(--sh);margin-top:-42px;position:relative;z-index:5}
+.figs__i{padding:26px 24px;border-right:1px solid var(--line)}
+.figs__i:last-child{border-right:0}
+.figs__n{font-family:var(--ui);font-size:2rem;font-weight:800;color:var(--brand);letter-spacing:-.03em;line-height:1;margin-bottom:8px}
+.figs__l{font-size:.94rem;color:var(--muted);line-height:1.5;font-family:var(--ui);font-weight:500}
+@media (max-width:900px){.figs{grid-template-columns:1fr 1fr;margin-top:-30px}.figs__i:nth-child(2){border-right:0}.figs__i:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:520px){.figs{grid-template-columns:1fr}.figs__i{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* ---------- Bölümler ---------- */
+.sec{padding:84px 0}
+.sec--tight{padding:56px 0}
+.sec--paper{background:var(--paper-2)}
+.sec--ink{background:var(--ink);color:#C3CFE2}
+.sec--ink h2,.sec--ink h3{color:#fff}
+@media (max-width:760px){.sec{padding:56px 0}}
+.sechead{max-width:660px;margin:0 0 40px}
+.sechead.center{margin-left:auto;margin-right:auto;text-align:center}
+.sechead.center .eyebrow{justify-content:center}
+.sechead h2{margin-bottom:.35em}
+.sechead p{color:var(--muted)}
+
+/* ---------- Kartlar ---------- */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;box-shadow:var(--sh)}
+.card__k{display:block;font-family:var(--ui);font-size:.7rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.card--brand{background:var(--brand-soft);border-color:var(--brand-line)}
+.card--brand .card__k{color:var(--brand)}
+.card--ok{background:var(--ok-soft);border-color:#C4E3D8}
+.card--ok .card__k{color:var(--ok)}
+.card--warn{background:var(--warn-soft);border-color:#EFD8C6}
+.card--warn .card__k{color:var(--warn)}
+.card--danger{background:var(--danger-soft);border-color:#F0CFCD}
+.card--danger .card__k{color:var(--danger)}
+.card--gold{background:var(--gold-soft);border-color:#EEDFC0}
+.card--gold .card__k{color:var(--gold)}
+@media (max-width:600px){.card{padding:22px 20px}}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:960px){.g3{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.g2,.g3{grid-template-columns:1fr}}
+
+/* ---------- Görsel kartlar ---------- */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:960px){.tiles{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.tiles{grid-template-columns:1fr}}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh);transition:.2s}
+.tile:hover{text-decoration:none;box-shadow:var(--sh-md);transform:translateY(-3px);border-color:var(--brand-line)}
+.tile__img{aspect-ratio:16/10;overflow:hidden;background:var(--paper-3)}
+.tile__img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.tile:hover .tile__img img{transform:scale(1.04)}
+.tile__b{padding:24px}
+.tile__n{font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.16em;color:var(--gold);display:block;margin-bottom:9px}
+.tile h3{margin-bottom:.35em}
+.tile p{font-size:.95rem;color:var(--muted);margin:0}
+.tile__go{display:inline-block;margin-top:14px;font-family:var(--ui);font-size:.85rem;font-weight:700;color:var(--brand)}
+
+/* ---------- Sayfa başlığı ---------- */
+.phead{background:var(--paper-2);border-bottom:1px solid var(--line);padding:34px 0 40px}
+.crumb{font-family:var(--ui);font-size:.8rem;font-weight:600;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--brand)}
+.crumb span{margin:0 8px;color:var(--line-2)}
+.phead h1{max-width:22ch}
+.phead .lede{max-width:70ch;margin-top:.5em}
+.phero{margin:0 0 40px;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md);aspect-ratio:21/8;background:var(--paper-3)}
+.phero img{width:100%;height:100%;object-fit:cover}
+.phero__cap{font-family:var(--ui);font-size:.78rem;color:var(--muted);margin:-30px 0 40px}
+
+/* ---------- İki sütunlu içerik ---------- */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;padding:52px 0 80px;align-items:start}
+@media (max-width:1024px){.layout{grid-template-columns:1fr;gap:44px}}
+.article{min-width:0;font-size:1.06rem}
+.article h2{margin-top:2.2em}
+.article h2:first-child{margin-top:0}
+.article h3{margin-top:1.8em}
+.article > p:first-child{font-size:1.14rem;color:var(--ink-2)}
+.aside{position:sticky;top:104px}
+@media (max-width:1024px){.aside{position:static}}
+.asidebox{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:20px}
+.asidebox h4{font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.asidenav{list-style:none;margin:0;padding:0}
+.asidenav li{margin-bottom:2px}
+.asidenav a{display:block;padding:10px 12px;border-radius:var(--r);font-family:var(--ui);font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.asidenav a:hover{background:#fff;color:var(--brand);text-decoration:none}
+.asidenav a.is-active{background:var(--brand);color:#fff}
+.asidebox p{font-size:.9rem;color:var(--muted);font-family:var(--ui);font-weight:500}
+
+/* ---------- Tablo ---------- */
+.tablewrap{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh);margin:26px 0;background:#fff}
+.tablescroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
+th{font-family:var(--ui);font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--ink);padding:14px 18px;text-align:left;white-space:nowrap}
+td{padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:var(--paper-2)}
+.tnote{font-family:var(--ui);font-size:.84rem;color:var(--muted);margin:-14px 0 28px;line-height:1.6}
+
+/* ---------- Kariyer kolları ---------- */
+.limb{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.limb:first-of-type{border-top:2px solid var(--ink)}
+.limb__l{width:38px;height:38px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-family:var(--ui);font-weight:800;font-size:.92rem}
+.limb h3{margin-bottom:.3em}
+.limb p{font-size:.98rem;margin:0}
+
+/* ---------- Adımlar ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media (max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step__n{font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.16em;color:#E6C173;margin-bottom:12px;display:block}
+.step h3{font-size:1.08rem;margin-bottom:.35em}
+.step p{font-size:.95rem;color:#A8B6CC;margin:0}
+
+/* ---------- SSS ---------- */
+.faq{border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 4px;font-family:var(--ui);font-weight:700;font-size:1.04rem;color:var(--ink);display:flex;justify-content:space-between;gap:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;flex:none;font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq__b{padding:0 4px 24px;max-width:78ch}
+
+/* ---------- Yazı listesi ---------- */
+.postlist{display:grid;gap:28px}
+.postitem{display:grid;grid-template-columns:280px 1fr;gap:28px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh)}
+.postitem__img{aspect-ratio:4/3;overflow:hidden;background:var(--paper-3)}
+.postitem__img img{width:100%;height:100%;object-fit:cover}
+.postitem__b{padding:26px 28px 26px 0}
+.postitem__d{font-family:var(--ui);font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px}
+.postitem h3{font-size:1.32rem;margin-bottom:.4em}
+.postitem details summary{cursor:pointer;list-style:none;font-family:var(--ui);font-size:.86rem;font-weight:700;color:var(--brand);margin-top:14px}
+.postitem details summary::-webkit-details-marker{display:none}
+.postitem details summary::after{content:" →"}
+.postitem details[open] summary::after{content:" ↑"}
+.postitem__more{padding-top:14px}
+@media (max-width:820px){.postitem{grid-template-columns:1fr}.postitem__img{aspect-ratio:16/9}.postitem__b{padding:24px}}
+
+/* ---------- Karar aracı ---------- */
+.tool{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md);background:#fff}
+.tool__bar{display:flex;align-items:center;gap:18px;padding:18px 28px;background:var(--ink);flex-wrap:wrap}
+.tool__s{font-family:var(--ui);font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E6C173;white-space:nowrap}
+.tool__m{flex:1;min-width:120px;height:6px;background:#2B3850;border-radius:99px;overflow:hidden}
+.tool__f{height:100%;background:#E6C173;width:0;border-radius:99px;transition:width .3s ease}
+.tool__b{padding:38px}
+@media (max-width:600px){.tool__b{padding:24px 20px}.tool__bar{padding:16px 20px}}
+.tool__q{font-family:var(--ui);font-size:1.4rem;font-weight:800;color:var(--ink);line-height:1.28;letter-spacing:-.02em;margin:0 0 24px}
+.choices{display:grid;gap:12px}
+.choice{text-align:left;background:#fff;border:1.5px solid var(--line-2);border-radius:var(--r);padding:19px 22px;cursor:pointer;font-family:var(--txt);font-size:1.06rem;color:var(--ink);line-height:1.45;display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:center;transition:.16s}
+.choice:hover{border-color:var(--brand);background:var(--brand-soft)}
+.choice b{width:32px;height:32px;border-radius:50%;background:var(--paper-3);color:var(--ink-2);display:grid;place-items:center;font-family:var(--ui);font-size:.86rem;font-weight:800}
+.choice:hover b{background:var(--brand);color:#fff}
+.picked{font-family:var(--ui);font-size:.86rem;font-weight:700;color:var(--muted);margin:-16px 0 20px}
+.fact{background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:var(--r);padding:24px}
+.fact b{display:block;font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
+.fact p{margin:0;font-size:1.02rem;color:var(--ink-2)}
+.rlist{list-style:none;padding:0;margin:24px 0 0;border-top:2px solid var(--ink)}
+.rlist li{padding:18px 0;border-bottom:1px solid var(--line)}
+.rq{display:block;font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ra{display:block;font-family:var(--ui);font-weight:700;color:var(--ink);margin-bottom:6px}
+.rf{font-size:.98rem;color:var(--body)}
+.olist{padding-left:24px;margin:16px 0 0}
+.olist li{margin-bottom:12px}
+
+/* ---------- Kaynakça ---------- */
+.refs{list-style:none;padding:0;margin:16px 0 0;counter-reset:r}
+.refs li{counter-increment:r;position:relative;padding:13px 0 13px 42px;border-bottom:1px solid var(--line);font-size:.92rem;line-height:1.6;font-family:var(--ui);font-weight:500}
+.refs li:last-child{border-bottom:0}
+.refs li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:var(--ui);font-size:.74rem;font-weight:800;color:var(--gold)}
+.stamp{font-family:var(--ui);font-size:.78rem;font-weight:600;letter-spacing:.06em;color:var(--muted);margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+
+/* ---------- Sonraki sayfa ---------- */
+.nextnav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}
+
+/* ---------- Kriz + footer ---------- */
+.crisis{background:var(--danger-soft);border-top:3px solid var(--danger)}
+.crisis__in{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:24px 0;align-items:start}
+.crisis__k{font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--danger);white-space:nowrap;padding-top:4px}
+.crisis__t{font-size:.98rem;color:#6A2724;line-height:1.6}
+.crisis a{color:var(--danger);font-weight:700}
+@media (max-width:640px){.crisis__in{grid-template-columns:1fr;gap:10px}}
+
+footer{background:var(--ink);color:#93A3BC;padding:68px 0 32px;font-size:.96rem}
+.fg{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.1fr;gap:44px;padding-bottom:44px;border-bottom:1px solid #24304A}
+@media (max-width:900px){.fg{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.fg{grid-template-columns:1fr;gap:30px}}
+footer h4{font-family:var(--ui);font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#E6C173;margin-bottom:18px}
+footer a{color:#B9C6D9}
+footer a:hover{color:#fff}
+.fnav{list-style:none;padding:0;margin:0}
+.fnav li{margin-bottom:10px}
+.flogo{display:flex;align-items:center;gap:13px;margin-bottom:18px}
+.flogo .logo__n{color:#fff}
+.ig{display:inline-flex;align-items:center;gap:10px;border:1.5px solid #34405C;border-radius:var(--r);padding:12px 20px;font-family:var(--ui);font-size:.86rem;font-weight:700;color:#fff}
+.ig:hover{background:#1C2740;text-decoration:none;color:#fff}
+.fbot{padding-top:26px;font-size:.86rem;color:#78889F;line-height:1.65}
+.fbot p{max-width:90ch}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:20px;top:12px;z-index:99;background:var(--brand);color:#fff;padding:12px 18px;border-radius:var(--r)}
+@media print{.hdr,.utility,.crisis,.btnrow,.aside,.nextnav{display:none!important}.layout{grid-template-columns:1fr}}
+
+.page{display:none}
+.page.is-on{display:block}
+
+/* --- içerik zenginleştirme --- */
+.figfull{margin:34px 0;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md)}
+.figfull img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.figfull figcaption{font-family:var(--ui);font-size:.8rem;font-weight:600;color:var(--muted);padding:12px 4px 0}
+.figsplit{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0}
+.figsplit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-lg);box-shadow:var(--sh)}
+@media (max-width:700px){.figsplit{grid-template-columns:1fr}}
+.pull{border-left:4px solid var(--gold);background:var(--gold-soft);padding:20px 24px;margin:30px 0;
+      font-family:var(--ui);font-weight:600;font-size:1.06rem;color:var(--ink);line-height:1.5;border-radius:0 var(--r) var(--r) 0}
+.kv{list-style:none;padding:0;margin:20px 0}
+.kv li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:190px 1fr;gap:20px}
+.kv li:first-child{border-top:1px solid var(--line)}
+.kv b{font-family:var(--ui);font-size:.9rem;color:var(--ink)}
+@media (max-width:620px){.kv li{grid-template-columns:1fr;gap:4px}}
+.cat{display:inline-block;font-family:var(--ui);font-size:.66rem;font-weight:800;letter-spacing:.12em;
+     text-transform:uppercase;color:var(--brand);background:var(--brand-soft);border:1px solid var(--brand-line);
+     padding:3px 9px;border-radius:4px;margin-bottom:10px}
+.article ul,.article ol{padding-left:24px;margin:0 0 1.2em}
+.article li{margin-bottom:.6em}
+.toc{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 26px;margin:0 0 36px}
+.toc h4{font-family:var(--ui);font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin-bottom:6px;font-family:var(--ui);font-size:.92rem;font-weight:600}
+.toc a{color:var(--ink-2)}
+
+.page{display:none}
+.page.is-on{display:block}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" id="skipLink">İçeriğe geç</a>
+<div class="utility"><div class="wrap utility__in">
+  <span class="utility__note">Eğitim ve bilgilendirme amaçlıdır · Tanı, tedavi veya danışmanlık hizmeti sunulmaz</span>
+  <a href="https://instagram.com/seymaaktass_" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg> @seymaaktass_</a>
+</div></div>
+<header class="hdr"><div class="wrap hdr__in">
+  <a class="logo" href="#ev" data-go="ev"><span class="logo__m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1z" fill="currentColor" stroke="none"/></svg></span>
+  <span><span class="logo__n">Şeyma Aktaş</span><span class="logo__r">Psikolojik Danışman</span></span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-label="Menüyü aç"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="nav" id="nav" aria-label="Ana gezinme">
+    <a href="#ev" data-go="ev" class="is-active">Ana Sayfa</a>
+    <div class="nav__item">
+      <button class="nav__btn" aria-expanded="false">PDR Rehberi <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="nav__menu"><a href="#beklenti" data-go="beklenti">Beklentiler ve gerçekler<small>Duyulanlar ve mevzuattaki karşılıkları</small></a><a href="#dortyil" data-go="dortyil">Dört yıl ne okuyorsun<small>Ders ağırlıkları, staj, üçüncü sınıf</small></a><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol<small>Diplomayla açılan ve açılmayan kapılar</small></a><a href="#yukseklisans" data-go="yukseklisans">Yüksek lisans yol ayrımı<small>Üç ayrı yol, üç ayrı yetki</small></a></div>
+    </div>
+    <a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a>
+    <a href="#yazilar" data-go="yazilar">Yazılar</a>
+    <a href="#hakkimda" data-go="hakkimda">Hakkımda</a>
+  </nav>
+  <a class="btn btn--sm" href="#arac" data-go="arac">Karar Destek Aracı</a>
+</div></header>
+<main id="main">
+<div class="page is-on" id="ev" data-title="Ana Sayfa">
+<section class="hero"><div class="hero__grid">
+  <div class="hero__col"><div class="hero__in">
+    <span class="eyebrow eyebrow--light">Rehberlik Ve Psikolojik Danışmanlık</span>
+    <h1>PDR'yi Seçmeden Önce Okunması Gereken Sayfa.</h1>
+    <p>Bölümü bu yıl bitirdim. Girerken duyduklarımla dört yılda gördüklerim aynı şey değildi.
+    Burada aradaki farkı, kaynağını göstererek yazıyorum.</p>
+    <div class="btnrow">
+      <a class="btn btn--light" href="#beklenti" data-go="beklenti">PDR Rehberi'ni Okumaya Başlayın</a>
+      <a class="btn btn--outline-light" href="#arac" data-go="arac">On Soruluk Karar Aracını Deneyin</a>
+    </div>
+  </div></div>
+  <div class="hero__ph"><img src="https://cdn.pixabay.com/photo/2017/07/15/22/07/library-2507902_1280.jpg" alt="Yüksek tavanlı tarihi kütüphane salonu"></div>
+</div></section>
+
+<div class="wrap">
+  <div class="figs">
+    <div class="figs__i"><div class="figs__n">3.182</div><div class="figs__l">2026'da PDR programlarına ayrılan toplam lisans kontenjanı</div></div>
+    <div class="figs__i"><div class="figs__n">118</div><div class="figs__l">Türkiye'de PDR eğitimi veren program sayısı</div></div>
+    <div class="figs__i"><div class="figs__n">377</div><div class="figs__l">Son KPSS döneminde Rehberlik branşına ayrılan kadro</div></div>
+    <div class="figs__i"><div class="figs__n">2025</div><div class="figs__l">PDR mezunlarını ilgilendiren iki mevzuat değişikliğinin yılı</div></div>
+  </div>
+  <p class="tnote" style="margin-top:16px">Veri tarihi 2026-08 · Kaynak: YÖK Atlas, ÖSYM yerleştirme sonuçları, MEB atama duyuruları · <span class="badge">Olası</span></p>
+</div>
+
+<section class="sec">
+  <div class="wrap"><div class="layout" style="padding:0">
+    <article class="article">
+      <span class="eyebrow">Neden Bu Site</span>
+      <h2 style="margin-top:0">Tercih Döneminde En Çok Eksik Olan Şey Bilgi Değil, Bilginin Tarihi</h2>
+      <p>Rehberlik ve Psikolojik Danışmanlık, Türkiye'de hakkında en çok yazılan ama en hızlı eskiyen bölümlerden
+      biri. Bunun sebebi bölümün kendisi değil; mesleğin sınırlarını çizen mevzuatın son yıllarda üst üste
+      değişmesi. Bir aday, internette bulduğu üç yazıdan üçünü de doğru sanarak okuyabiliyor; oysa yazıların
+      ikisi geçerliliğini yitirmiş bir düzeni anlatıyor olabiliyor.</p>
+      <p>Bu sitenin ayırt edici tarafı, bilgiyi vermekten çok bilginin <strong>ne kadar sağlam</strong> olduğunu
+      göstermesi. Her iddianın yanında bir etiket var: mevzuat metnine dayanan bilgi ayrı, ikincil kaynaktan
+      derlenip doğrulanması gereken bilgi ayrı, deneyime dayalı yorum ayrı işaretleniyor. Sayı içeren her cümlenin
+      yanında veri tarihi duruyor.</p>
+      <figure class="figfull"><img src="https://cdn.pixabay.com/photo/2012/02/22/20/08/classroom-15593_1280.jpg" alt="Derste not tutan üniversite öğrencileri"><figcaption>Bölümün gerçek koşullarını konuşmanın en iyi zamanı, tercih formu doldurulmadan önceki dönem.</figcaption></figure>
+      <p>İkinci ayırt edici taraf, sitede satılan bir şeyin olmaması. Randevu yok, seans yok, ücret yok, danışan
+      yorumu yok. Bu bir tercih değil, bir zorunluluk: Psikolojik Danışman unvanı bu hizmetlerin sunulmasına
+      yetki vermiyor ve bunu görünür kılmak, bir adayın alanı doğru anlaması için en gerekli bilgilerden biri.</p>
+      <div class="pull">Bir bilgiye güvenmeden önce sorulacak tek soru şu: bu ne zaman yazıldı ve o tarihten sonra
+      mevzuat değişti mi?</div>
+    </article>
+    <aside class="aside">
+      <div class="asidebox"><h4>Hızlı Başlangıç</h4><ul class="asidenav">
+        <li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li>
+        <li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li>
+        <li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li>
+        <li><a href="#yazilar" data-go="yazilar">Yazılar — 16 Başlık</a></li>
+      </ul></div>
+      <div class="asidebox"><h4>Bu Sitede Bulamazsınız</h4>
+        <p>Randevu ve seans sistemi · Ücret bilgisi · Danışan yorumu · Kişiye özel değerlendirme ·
+        Tanı ve tedavi içeriği · Kaynağı gösterilmemiş istatistik</p></div>
+    </aside>
+  </div></div>
+</section>
+
+<section class="sec sec--paper">
+  <div class="wrap">
+    <div class="sechead"><span class="eyebrow">Mesleki Çerçeve</span>
+      <h2>Ne Yapıyorum, Ne Yapmıyorum</h2>
+      <p>Bu ayrım bir nezaket meselesi değil, bir yetki meselesi. Sitenin en başına koymamın sebebi de bu.</p></div>
+    <div class="g2">
+      <div class="card card--ok"><span class="card__k">Yapıyorum</span><h3>Kaynaklı Bilgilendirme</h3>
+        <p>PDR alanına dair bilgiyi mevzuata ve resmî verilere dayandırarak derliyor; tercih aşamasındaki adaylara,
+        öğrencilere ve velilere aktarıyorum. Her iddianın yanında bir güven etiketi, her sayfanın sonunda kaynakça var.</p></div>
+      <div class="card card--danger"><span class="card__k">Yapmıyorum</span><h3>Terapi, Tanı, Tedavi, Randevu</h3>
+        <p>Bu site üzerinden psikoterapi, tanı, tedavi ya da bireysel danışmanlık hizmeti sunmuyorum; kişiye özel
+        değerlendirme yapmıyorum. Resmî unvanım <strong>Psikolojik Danışman</strong>'dır — psikolog veya klinik
+        psikolog değilim. Tanı koyma ve ilaç yazma yetkisi yalnızca hekimlere aittir (1219 sayılı Kanun, Ek Madde 13).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sechead center"><span class="eyebrow">PDR Rehberi</span>
+      <h2>Dört Bölümde Bütün Tablo</h2>
+      <p>Hepsi aynı soruya farklı yerlerden bakıyor: bu bölümü seçersem gerçekte ne oluyor?</p></div>
+    <div class="tiles">
+      <a class="tile" href="#beklenti" data-go="beklenti"><div class="tile__img"><img src="https://cdn.pixabay.com/photo/2012/02/22/20/08/classroom-15593_1280.jpg" alt="Derste not tutan üniversite öğrencileri"></div>
+        <div class="tile__b"><span class="tile__n">BÖLÜM 01</span><h3>Beklentiler Ve Gerçekler</h3>
+        <p>Tercih döneminde en sık duyulan altı cümle ve mevzuattaki karşılıkları.</p><span class="tile__go">Bu Bölümü Okumaya Başlayın →</span></div></a>
+      <a class="tile" href="#dortyil" data-go="dortyil"><div class="tile__img"><img src="https://cdn.pixabay.com/photo/2016/02/06/06/45/school-1182584_1280.jpg" alt="Boş bir sınıfta sıralanmış öğrenci sandalyeleri"></div>
+        <div class="tile__b"><span class="tile__n">BÖLÜM 02</span><h3>Dört Yıl Ne Okuyorsun</h3>
+        <p>Yıl yıl ders ağırlıkları, staj süreci ve bölümün kırılma noktası olan üçüncü sınıf.</p><span class="tile__go">Bu Bölümü Okumaya Başlayın →</span></div></a>
+      <a class="tile" href="#kariyer" data-go="kariyer"><div class="tile__img"><img src="https://cdn.pixabay.com/photo/2015/08/06/13/43/spiral-staircase-877834_1280.jpg" alt="Yukarı doğru uzanan döner merdiven"></div>
+        <div class="tile__b"><span class="tile__n">BÖLÜM 03</span><h3>Kariyer Haritası — Beş Kol</h3>
+        <p>Diplomayla açılan kapılar ile diplomanın üstüne bir şey eklenerek açılanlar.</p><span class="tile__go">Bu Bölümü Okumaya Başlayın →</span></div></a>
+      <a class="tile" href="#yukseklisans" data-go="yukseklisans"><div class="tile__img"><img src="https://cdn.pixabay.com/photo/2016/03/26/22/21/books-1281581_1280.jpg" alt="Kütüphane rafında sıralanmış kitaplar"></div>
+        <div class="tile__b"><span class="tile__n">BÖLÜM 04</span><h3>Yüksek Lisans Yol Ayrımı</h3>
+        <p>Üç ayrı yol, üç ayrı yetki. Yanlış yolu seçmek iki yıl demek.</p><span class="tile__go">Bu Bölümü Okumaya Başlayın →</span></div></a>
+      <a class="tile" href="#unvanlar" data-go="unvanlar"><div class="tile__img"><img src="https://cdn.pixabay.com/photo/2014/08/08/21/03/bookshelf-413705_1280.jpg" alt="Ahşap kitaplık rafları"></div>
+        <div class="tile__b"><span class="tile__n">REFERANS</span><h3>Unvanlar Ve Yetkiler Karşılaştırması</h3>
+        <p>Psikolog, psikolojik danışman, klinik psikolog: kim ne yapabilir, kim yapamaz.</p><span class="tile__go">Bu Bölümü Okumaya Başlayın →</span></div></a>
+      <a class="tile" href="#arac" data-go="arac"><div class="tile__img"><img src="https://cdn.pixabay.com/photo/2020/06/12/20/33/new-year-5291766_1280.jpg" alt="Yol ayrımında farklı yönleri gösteren tabela"></div>
+        <div class="tile__b"><span class="tile__n">ARAÇ</span><h3>Karar Destek Aracı</h3>
+        <p>On soru, puan yok. Her seçimin karşısına verideki karşılığı konuyor.</p><span class="tile__go">Aracı Şimdi Çalıştırın →</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--ink">
+  <div class="wrap">
+    <div class="sechead"><span class="eyebrow eyebrow--light">Nasıl Kullanılır</span><h2>Dört Adımda</h2></div>
+    <div class="steps">
+      <div class="step"><span class="step__n">ADIM 01</span><h3>Unvanla Başlayın</h3>
+      <p>Hedeflediğiniz işi hangi unvanın yapabildiğini öğrenmeden bölüm seçmek, yanlış kapıya yatırım yapmak olur.</p></div>
+      <div class="step"><span class="step__n">ADIM 02</span><h3>Sayılara Bakın</h3>
+      <p>Kontenjan ve atama rakamlarını yan yana koyun. Bölümün ölçeğini görmeden plan yapılmıyor.</p></div>
+      <div class="step"><span class="step__n">ADIM 03</span><h3>Karar Aracını Çalıştırın</h3>
+      <p>On soru. Sonunda seçimlerinizi ve karşılıklarını içeren, yazdırılabilir bir karar notu çıkıyor.</p></div>
+      <div class="step"><span class="step__n">ADIM 04</span><h3>Kaynaktan Doğrulayın</h3>
+      <p>Resmî Gazete, YÖK Atlas, ÖSYM ve MEB duyuruları. Bu sitedekiler dahil hiçbir ikincil kaynağa tek başına güvenmeyin.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sechead"><span class="eyebrow">Kimler İçin</span><h2>Bu Site Kime Yazıldı</h2></div>
+    <div class="g3">
+      <div class="card"><span class="card__k">01</span><h3>Tercih Dönemindeki Aday</h3>
+      <p>Puanı PDR'ye yetiyor ama bölümün mezuniyet sonrasını bilmiyor. Buradaki kariyer haritası ve unvan tablosu,
+      tercih listesini doldurmadan önce cevaplanması gereken soruları önüne koyuyor.</p></div>
+      <div class="card"><span class="card__k">02</span><h3>Bölümü Okuyan Öğrenci</h3>
+      <p>Birinci ya da ikinci sınıfta “sonra ne olacak” sorusunu erken sormak isteyen öğrenci. Yüksek lisans yol
+      ayrımı ve staj bölümleri özellikle bu okuyucu düşünülerek yazıldı.</p></div>
+      <div class="card"><span class="card__k">03</span><h3>Veli</h3>
+      <p>Çocuğunun listesinde PDR'yi gören ve mesleğin ne olduğunu merak eden veli. Unvanlar sayfası, gündelik
+      konuşmada karışan üç mesleği net biçimde ayırıyor.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper">
+  <div class="wrap">
+    <div class="sechead"><span class="eyebrow">Sık Sorulanlar</span><h2>Merak Edilenler</h2></div>
+    <div class="faq">
+      <details open><summary>Buradan Randevu Alabilir Miyim?</summary><div class="faq__b">Hayır. Bu site üzerinden danışmanlık, terapi veya seans hizmeti sunulmuyor; randevu sistemi de yok. Kişisel bir psikolojik durum için bir hekime ya da yetkili bir ruh sağlığı uzmanına başvurmanız gerekir.</div></details>
+      <details><summary>PDR Mezunu Psikolog Mudur?</summary><div class="faq__b">Hayır. PDR mezununun resmî unvanı <strong>Psikolojik Danışman</strong>'dır. Psikolog ve klinik psikolog ayrı unvanlardır. <a href="#unvanlar" data-go="unvanlar">Karşılaştırma Tablosu</a></div></details>
+      <details><summary>Psikoloji Okuyup Formasyonla Rehber Öğretmen Olabilir Miyim?</summary><div class="faq__b">Bu plan artık geçerli değil. Danıştay'ın 2022 tarihli kararıyla psikoloji mezunlarının pedagojik formasyon eğitimiyle Rehberlik alanına atanma yolu durduruldu. <span class="badge badge--k">Kesin</span></div></details>
+      <details><summary>PDR Mezunu Kendi Merkezini Açabilir Mi?</summary><div class="faq__b">Üç ayrı kapı var ve sık karıştırılıyor: klinik psikoloji yüksek lisansıyla ruhsatlı sağlık birimi; aile danışmanlığı yüksek lisansı veya sertifikasıyla aile danışma merkezi; MEB Özel Öğretim mevzuatıyla özel psikolojik danışma merkezi. Üçüncü yol 3 Ocak 2025 tarihli yönetmelik değişikliğiyle PDR mezunlarına açıldı. <span class="badge">Olası</span></div></details>
+      <details><summary>PDR Bölümünde Matematik Var Mı?</summary><div class="faq__b">Doğrudan matematik dersi yerine <strong>istatistik</strong> ve <strong>ölçme ve değerlendirme</strong> dersleri var. Bunlar sayısal düşünme gerektiriyor ama lise matematiği düzeyinde bir işlem yükü taşımıyor. <span class="badge badge--v">Varsayım</span></div></details>
+      <details><summary>Karar Aracındaki Yanıtlarım Kaydediliyor Mu?</summary><div class="faq__b">Hayır. Araç tamamen tarayıcınızda çalışıyor; yanıtlar sunucuya gönderilmiyor, kaydedilmiyor. Bu bir test değildir: puan vermez, seviye belirlemez, bölüm önermez.</div></details>
+      <details><summary>Buradaki Bilgilere Güvenebilir Miyim?</summary><div class="faq__b">Kısmen — ve bunu açıkça yazıyorum. Her iddianın yanında bir güven etiketi var: <span class="badge badge--k">Kesin</span> mevzuat metnine dayanan, <span class="badge">Olası</span> ikincil kaynaktan derlenip doğrulanması gereken, <span class="badge badge--v">Varsayım</span> ise deneyime dayalı yorum.</div></details>
+    </div>
+  </div>
+</section>
+</div><div class="page" id="beklenti" data-title="Beklentiler Ve Gerçekler"><div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span>PDR Rehberi<span>/</span><strong style="color:var(--ink)">Beklentiler Ve Gerçekler</strong></div><h1>Beklentiler Ve Gerçekler</h1><p class="lede">Dört yıl boyunca en sık duyduğum altı cümle, mevzuattaki ve verideki karşılığıyla birlikte.</p></div></div><div class="wrap"><div class="layout"><article class="article">
+<div class="toc"><h4>Bu Sayfada</h4><ol>
+<li><a href="#t1">Altı Cümle, Altı Karşılık</a></li>
+<li><a href="#t2">Bölümün Gerçekten İyi Olduğu Şey</a></li>
+<li><a href="#t3">Ölçek Meselesi: 3.000'E Karşı 377</a></li>
+<li><a href="#t4">Kime Uygun, Kime Zor</a></li>
+</ol></div>
+
+<figure class="figfull"><img src="https://cdn.pixabay.com/photo/2012/02/22/20/08/classroom-15593_1280.jpg" alt="Derste not tutan üniversite öğrencileri"><figcaption>Bölüm tanıtım metinleri ne okuyacağınızı anlatır; ne olacağınızı anlatmaz.</figcaption></figure>
+
+<h2 id="t1">Altı Cümle, Altı Karşılık</h2>
+<p>Tercih döneminde bir bölüm hakkında duyduklarınızın çoğu, o bölümü okumamış kişilerden gelir. Bu doğal; ama
+sonuç olarak dolaşımdaki cümlelerin bir kısmı bölümün gerçek çerçevesiyle örtüşmez. Aşağıdaki tablo, dört yıl
+boyunca en sık duyduğum altı cümleyi ve her birinin mevzuattaki ya da verideki karşılığını yan yana koyuyor.</p>
+
+<div class="tablewrap"><div class="tablescroll"><table>
+<thead><tr><th>Girerken duyulan</th><th>Karşılığı</th><th>Güven</th></tr></thead><tbody>
+<tr><td>“Terapi öğreneceğim.”</td><td>Lisans ağırlıklı olarak gelişimsel ve önleyici rehberlik ile okul psikolojik danışmanlığı üzerine kurulu. Terapi becerisi lisansüstünde geliyor.</td><td><span class="badge">Olası</span></td></tr>
+<tr><td>“Mezun olunca kendi ofisimi açarım.”</td><td>Kendi adına ruhsatlı sağlık birimi açma yetkisi klinik psikolog unvanına tanınmış. O unvan, PDR lisansı üzerine klinik psikoloji yüksek lisansıyla alınıyor.</td><td><span class="badge badge--k">Kesin</span></td></tr>
+<tr><td>“Psikolog olacağım.”</td><td>PDR mezununun resmî unvanı Psikolojik Danışman'dır. Psikolog ve klinik psikolog ayrı unvanlar.</td><td><span class="badge badge--k">Kesin</span></td></tr>
+<tr><td>“Tanı koyarım.”</td><td>Tanı ve reçete yetkisi yalnızca hekimde. Dayanağı 1219 sayılı Kanun Ek Madde 13. Hangi yüksek lisansı yaparsanız yapın değişmiyor.</td><td><span class="badge badge--k">Kesin</span></td></tr>
+<tr><td>“Devlete atanırım.”</td><td>Yılda yaklaşık 3.000 kişi bölüme giriyor; son KPSS döneminde Rehberlik branşına ayrılan kadro 377'ydi.</td><td><span class="badge">Olası</span></td></tr>
+<tr><td>“İnsanları dinlemek yorucu değil.”</td><td>Yardım mesleklerinde tükenmişlik ve eşduyum yorgunluğu, üzerine ayrı bir literatür kurulmuş yerleşik bir olgu.</td><td><span class="badge">Olası</span></td></tr>
+</tbody></table></div></div>
+<p class="tnote">Veri tarihi 2026-08.</p>
+
+<h2 id="t2">Bölümün Gerçekten İyi Olduğu Şey</h2>
+<p>Yukarıdaki tablo caydırıcı görünebilir; amacı bu değil. PDR, insanın gelişimini yaş dönemleri boyunca
+sistematik biçimde okumayı öğreten az sayıdaki lisans programından biri. Bir çocuğun neden o davranışı
+gösterdiğini, bir ergenin neden o kararı verdiğini kuramsal bir çerçeveyle görmeye başlıyorsunuz. Bu, sınavla
+ölçülen bir bilgi değil; bakış biçiminde kalıcı bir değişiklik.</p>
+<p>Bölüm aynı zamanda geniş. Okul, kurum, insan kaynakları, akademi ve lisansüstü üzerinden klinik alan — hepsi
+aynı diplomadan çıkabiliyor. Sorun bölümün dar olması değil; sorun, hangi kapının diplomayla, hangisinin
+diplomanın üstüne eklenen bir şeyle açıldığının yeterince anlatılmaması.</p>
+
+<div class="figsplit"><img src="https://cdn.pixabay.com/photo/2017/07/15/22/07/library-2507902_1280.jpg" alt="Yüksek tavanlı tarihi kütüphane salonu"><img src="https://cdn.pixabay.com/photo/2015/09/05/07/28/writing-923882_1280.jpg" alt="Deftere el yazısıyla not alan bir kişi"></div>
+
+<h2 id="t3">Ölçek Meselesi: 3.000'E Karşı 377</h2>
+<p>Bir bölümü değerlendirirken en çok atlanan şey ölçek. PDR'ye yılda yaklaşık üç bin kişi giriyor; son KPSS
+döneminde MEB'in Rehberlik branşına ayırdığı kadro ise 377'ydi. Bu iki sayı arasındaki fark, bölümün kötü
+olduğunu göstermez — atanmanın <em>tek</em> plan olamayacağını gösterir. <span class="badge">Olası</span></p>
+<p>Bu oranı bilerek giren aday, dört yılı farklı geçirir. Hangi dersi ciddiye alacağını, nerede staj yapacağını,
+ALES'e ne zaman başlayacağını baştan bilir. Bilmeden giren aday ise aynı bilgiyi dördüncü sınıfta, hazırlık
+yapacak zamanı kalmadığında öğrenir.</p>
+<div class="pull">Atanma bir plan değil, bir ihtimaldir. Plan, ihtimalin gerçekleşmediği durumda ne yapacağınızdır.</div>
+
+<h2 id="t4">Kime Uygun, Kime Zor</h2>
+<ul>
+<li><strong>Uygun:</strong> Uzun vadeli düşünebilen, lisansüstünü baştan hesaba katan, “atanamazsam ne yaparım”
+sorusuna daha tercih ederken bir cevabı olan aday.</li>
+<li><strong>Zor:</strong> Dört yılı bitirip planlamaya başlamayı düşünen, bölümü yalnızca “insanlarla konuşmayı
+seviyorum” cümlesiyle seçen aday.</li>
+<li><strong>Yanlış kapı:</strong> Asıl hedefi klinik psikoterapi olan ve bunun için ek bir yüksek lisans yapmayı
+düşünmeyen aday. <span class="badge badge--k">Kesin</span></li>
+</ul>
+<h2 id="kaynakca-beklenti">Kaynakça</h2>
+<ol class="refs">
+<li>1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun, Ek Madde 13.</li>
+<li>Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği'nde Değişiklik, T.C. Resmî Gazete, 03.01.2025, S. 32771 (Mükerrer).</li>
+<li>Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında Yönetmelik, T.C. Resmî Gazete, 29.03.2025, S. 32856.</li>
+<li>Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik, T.C. Resmî Gazete, 12.11.2025, S. 33075.</li>
+<li>Millî Eğitim Bakanlığı Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği, T.C. Resmî Gazete, 14.08.2020. (10.11.2017 tarihli önceki yönetmeliğin yerini almıştır.)</li>
+<li>Yükseköğretim Kurulu — YÖK Lisans Atlası, Rehberlik ve Psikolojik Danışmanlık.</li>
+<li>ÖSYM — YKS Yükseköğretim Programları ve Kontenjanları Kılavuzu.</li>
+<li>Millî Eğitim Bakanlığı öğretmen atama duyuruları ve MEB Akademi / AGS düzenlemeleri.</li>
+<li>6698 sayılı Kişisel Verilerin Korunması Kanunu.</li>
+</ol>
+<p class="stamp">Son güncelleme 24 Ağustos 2026 · Veri tarihi 2026-08</p><div class="nextnav"><span></span><a class="btn" href="#dortyil" data-go="dortyil">Sonraki Bölüm: Dört Yıl Ne Okuyorsun →</a></div></article><aside class="aside"><div class="asidebox"><h4>PDR Rehberi</h4><ul class="asidenav"><li><a href="#beklenti" data-go="beklenti" class="is-active">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans">Yüksek Lisans Yol Ayrımı</a></li></ul></div><div class="asidebox"><h4>Referans</h4><ul class="asidenav"><li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li><li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li><li><a href="#yazilar" data-go="yazilar">Yazılar</a></li></ul></div><div class="asidebox"><h4>Güven Etiketleri</h4><p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanır.</p><p style="margin-top:8px"><span class="badge">Olası</span> ikincil kaynaktan derlenmiştir, doğrulanmalıdır.</p><p style="margin-top:8px"><span class="badge badge--v">Varsayım</span> deneyime dayalı yorumdur.</p></div></aside></div></div></div><div class="page" id="dortyil" data-title="Dört Yıl Ne Okuyorsun"><div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span>PDR Rehberi<span>/</span><strong style="color:var(--ink)">Dört Yıl Ne Okuyorsun</strong></div><h1>Dört Yıl Ne Okuyorsun</h1><p class="lede">Yıl yıl ders ağırlıkları, staj süreci ve bölümün kırılma noktası olan üçüncü sınıf.</p></div></div><div class="wrap"><div class="layout"><article class="article">
+<div class="toc"><h4>Bu Sayfada</h4><ol>
+<li><a href="#d1">Yıl Yıl Ağırlıklar</a></li>
+<li><a href="#d2">Kırılma Noktası: Üçüncü Yıl</a></li>
+<li><a href="#d3">Süpervizyon Neden Var</a></li>
+<li><a href="#d4">Staj Ve Kurum Deneyimi</a></li>
+<li><a href="#d5">Sık Sorulan Üç Şey</a></li>
+</ol></div>
+
+<figure class="figfull"><img src="https://cdn.pixabay.com/photo/2016/02/06/06/45/school-1182584_1280.jpg" alt="Boş bir sınıfta sıralanmış öğrenci sandalyeleri"><figcaption>Programlar üniversiteden üniversiteye değişir; omurga büyük ölçüde ortaktır.</figcaption></figure>
+
+<h2 id="d1">Yıl Yıl Ağırlıklar</h2>
+<p>Aşağıdaki dağılım genel bir çerçevedir; kesin ders listesi için tercih edeceğiniz üniversitenin kendi
+müfredatına bakmanız gerekir. <span class="badge badge--v">Varsayım</span></p>
+
+<div class="tablewrap"><div class="tablescroll"><table>
+<thead><tr><th>Yıl</th><th>Ağırlık</th><th>Tipik dersler</th></tr></thead><tbody>
+<tr><td><strong>1</strong></td><td>Temel psikoloji ve eğitim bilimleri</td><td>Psikolojiye giriş, gelişim psikolojisi, eğitim bilimine giriş, felsefe, istatistik</td></tr>
+<tr><td><strong>2</strong></td><td>Kuram</td><td>Kişilik kuramları, öğrenme psikolojisi, PDR ilke ve teknikleri, mesleki rehberlik, ölçme ve değerlendirme</td></tr>
+<tr><td><strong>3</strong></td><td>Beceri</td><td>Bireyle psikolojik danışma uygulaması, grupla psikolojik danışma, psikolojik testler, davranış bozuklukları, aile danışmanlığına giriş</td></tr>
+<tr><td><strong>4</strong></td><td>Alan</td><td>Okullarda rehberlik uygulaması, kurum deneyimi, öğretmenlik uygulaması, seminer ve bitirme çalışması</td></tr>
+</tbody></table></div></div>
+
+<p>Bu yapının mantığı şu: önce insanın nasıl geliştiğini öğreniyorsunuz, sonra bu gelişimi açıklayan kuramları,
+sonra kuramı bir görüşmeye dönüştüren teknikleri, en sonunda da bu tekniklerin gerçek bir kurumda nasıl
+işlediğini. Sıralamayı bozmak mümkün değil; üçüncü sınıf uygulaması ikinci sınıf kuramı olmadan anlamsız kalıyor.</p>
+
+<h2 id="d2">Kırılma Noktası: Üçüncü Yıl</h2>
+<p>İlk iki yıl okumakla geçiyor. Üçüncü yılda ilk kez birinin karşısına oturup görüşme yapıyorsunuz ve bu görüşme
+genellikle kaydediliyor, süpervizyonda dinleniyor, satır satır konuşuluyor. Bölümü sevip sevmediğinizi burada
+anlıyorsunuz — sınav notlarında değil.</p>
+
+<div class="figsplit"><img src="https://cdn.pixabay.com/photo/2016/11/19/15/18/woman-1839798_1280.jpg" alt="Kütüphanede koltukta oturup kitap okuyan bir kadın"><img src="https://cdn.pixabay.com/photo/2015/05/31/15/14/woman-792162_1280.jpg" alt="Not defterine yazan bir el"></div>
+
+<p>Bu aynı zamanda bölümün duygusal yükünün ilk göründüğü yer. Anlatılan bir hikâyenin sorumluluğunu taşımak,
+ders çalışmaktan farklı bir yorgunluk. İlk iki yılda “galiba yanlış bölümdeyim” hissi yaşamak yaygın; ama o his
+kararın kendisi değil, çünkü bölümün asıl işi henüz başlamamış oluyor. <span class="badge badge--v">Varsayım</span></p>
+
+<h2 id="d3">Süpervizyon Neden Var</h2>
+<p>Süpervizyon, yaptığınız görüşmenin daha deneyimli biri tarafından gözden geçirilmesi demek. Yeni başlayan
+birinin kendi hatasını fark etmesi çok zor olduğu için alan bu denetimi bir eğitim aracı olarak kurumsallaştırmış
+durumda. Kendi sesinizi dinlemek — verdiğiniz sessizliği, kaçırdığınız cümleyi, çok erken sorduğunuz soruyu
+görmek — dört yılın en zorlayıcı ve en öğretici kısmı. <span class="badge">Olası</span></p>
+<div class="pull">Süpervizyon bir sınav değil, bir ayna. Rahatsız etmesi işe yaradığının işareti.</div>
+
+<h2 id="d4">Staj Ve Kurum Deneyimi</h2>
+<p>Uygulama dersleri genellikle Millî Eğitim Bakanlığı'na bağlı okullarda ve rehberlik araştırma merkezlerinde
+(RAM) yürütülüyor. Okul rehberlik servisinin işleyiş çerçevesi MEB Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği'nde (14.08.2020) tanımlı;
+staja başlamadan önce bu yönetmeliğe göz atmak, kurumda ne yapıp ne yapamayacağınızı baştan görmenizi sağlıyor.
+<span class="badge">Olası</span></p>
+<div class="card card--brand"><span class="card__k">Pratik Uyarı</span>
+<p>Staj, mezuniyet sonrası iş bulmanın en gerçekçi kanallarından biri. Staj yaptığınız kurumla ilişkiyi bir ders
+yükümlülüğü gibi değil, bir referans ilişkisi gibi yürütün: devamlılık, dakiklik ve gizliliğe özen, o kurumdan
+alacağınız referansın içeriğini belirliyor.</p></div>
+
+<h2 id="d5">Sık Sorulan Üç Şey</h2>
+<ul class="kv">
+<li><b>Bölümde matematik var mı?</b><span>Doğrudan matematik değil; istatistik ve ölçme-değerlendirme dersleri var. Sayısal düşünme gerekiyor, ağır işlem yükü yok. <span class="badge badge--v">Varsayım</span></span></li>
+<li><b>Yabancı dil şart mı?</b><span>Lisans için değil; lisansüstü başvurularında belirleyici. Alanın güncel literatürünün önemli kısmı İngilizce. <span class="badge">Olası</span></span></li>
+<li><b>Bölüm içinde uzmanlaşma var mı?</b><span>Lisansta yok; uzmanlaşma yüksek lisansta başlıyor. Lisansta yapılabilecek şey, seçmeli dersler ve staj yeriyle bir yön belirlemek. <span class="badge badge--v">Varsayım</span></span></li>
+</ul>
+<h2 id="kaynakca-dortyil">Kaynakça</h2>
+<ol class="refs">
+<li>1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun, Ek Madde 13.</li>
+<li>Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği'nde Değişiklik, T.C. Resmî Gazete, 03.01.2025, S. 32771 (Mükerrer).</li>
+<li>Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında Yönetmelik, T.C. Resmî Gazete, 29.03.2025, S. 32856.</li>
+<li>Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik, T.C. Resmî Gazete, 12.11.2025, S. 33075.</li>
+<li>Millî Eğitim Bakanlığı Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği, T.C. Resmî Gazete, 14.08.2020. (10.11.2017 tarihli önceki yönetmeliğin yerini almıştır.)</li>
+<li>Yükseköğretim Kurulu — YÖK Lisans Atlası, Rehberlik ve Psikolojik Danışmanlık.</li>
+<li>ÖSYM — YKS Yükseköğretim Programları ve Kontenjanları Kılavuzu.</li>
+<li>Millî Eğitim Bakanlığı öğretmen atama duyuruları ve MEB Akademi / AGS düzenlemeleri.</li>
+<li>6698 sayılı Kişisel Verilerin Korunması Kanunu.</li>
+</ol>
+<p class="stamp">Son güncelleme 24 Ağustos 2026 · Veri tarihi 2026-08</p><div class="nextnav"><a class="btn btn--ghost" href="#beklenti" data-go="beklenti">← Önceki Bölüm: Beklentiler Ve Gerçekler</a><a class="btn" href="#kariyer" data-go="kariyer">Sonraki Bölüm: Kariyer Haritası →</a></div></article><aside class="aside"><div class="asidebox"><h4>PDR Rehberi</h4><ul class="asidenav"><li><a href="#beklenti" data-go="beklenti">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil" class="is-active">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans">Yüksek Lisans Yol Ayrımı</a></li></ul></div><div class="asidebox"><h4>Referans</h4><ul class="asidenav"><li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li><li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li><li><a href="#yazilar" data-go="yazilar">Yazılar</a></li></ul></div><div class="asidebox"><h4>Güven Etiketleri</h4><p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanır.</p><p style="margin-top:8px"><span class="badge">Olası</span> ikincil kaynaktan derlenmiştir, doğrulanmalıdır.</p><p style="margin-top:8px"><span class="badge badge--v">Varsayım</span> deneyime dayalı yorumdur.</p></div></aside></div></div></div><div class="page" id="kariyer" data-title="Kariyer Haritası"><div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span>PDR Rehberi<span>/</span><strong style="color:var(--ink)">Kariyer Haritası — Beş Kol</strong></div><h1>Kariyer Haritası — Beş Kol</h1><p class="lede">Bazı kollar diplomayla açılıyor, bazıları diplomanın üstüne eklenen bir şeyle.</p></div></div><div class="wrap"><div class="layout"><article class="article">
+<div class="toc"><h4>Bu Sayfada</h4><ol>
+<li><a href="#k1">Beş Kol</a></li>
+<li><a href="#k2">2025'Te Değişen Ne?</a></li>
+<li><a href="#k3">Danıştay Kararı Ve Sistem Değişikliği</a></li>
+<li><a href="#k4">Hangi Kol Hangi Hazırlığı İster</a></li>
+</ol></div>
+
+<figure class="figfull"><img src="https://cdn.pixabay.com/photo/2015/08/06/13/43/spiral-staircase-877834_1280.jpg" alt="Yukarı doğru uzanan döner merdiven"><figcaption>Kariyer sorusunu doğru sormanın yolu, kapıları ikiye ayırmaktan geçer.</figcaption></figure>
+
+<h2 id="k1">Beş Kol</h2>
+<p>PDR lisansından çıkan yolları, hangi anahtarla açıldıklarına göre ayırmak en sağlıklısı: diplomanın kendisiyle
+açılanlar ve diplomanın üstüne bir yüksek lisans, sertifika ya da ruhsat eklenerek açılanlar.</p>
+
+<div class="limb"><div class="limb__l">A</div><div><h3>Kamu / Eğitim</h3>
+<p>AGS + MEB Akademi → rehber öğretmen (okul) veya RAM. Diplomayla açılır; darboğaz sınavda ve kontenjanda.</p></div></div>
+<div class="limb"><div class="limb__l">B</div><div><h3>Kamu / Sosyal</h3>
+<p>KPSS → Aile ve Sosyal Hizmetler Bakanlığı, Adalet Bakanlığı (denetimli serbestlik). Diplomayla açılır; kadro sayısı yıla göre çok değişken.</p></div></div>
+<div class="limb"><div class="limb__l">C</div><div><h3>Özel Sektör</h3>
+<p>Özel okul rehberlik servisi, eğitim kurumları, insan kaynakları. Diplomayla açılır; merkezî sınav yok, referans ve staj belirleyici.</p></div></div>
+<div class="limb"><div class="limb__l">D</div><div><h3>Akademi</h3>
+<p>Tezli yüksek lisans → doktora → araştırma görevlisi / öğretim üyesi. ALES ve yabancı dil şartı var; uzun soluklu ama en öngörülebilir yollardan biri.</p></div></div>
+<div class="limb"><div class="limb__l">E</div><div><h3>Serbest Çalışma — Üç Ayrı Kapı</h3>
+<p><strong>E1</strong> Klinik psikoloji yüksek lisansı → klinik psikolog → kendi adına ruhsatlı birim.<br>
+<strong>E2</strong> Aile danışmanlığı yüksek lisansı veya sertifikası → aile danışma merkezi.<br>
+<strong>E3</strong> MEB Özel Öğretim mevzuatı → özel psikolojik danışma merkezi.</p></div></div>
+
+<div class="figsplit"><img src="https://cdn.pixabay.com/photo/2020/06/12/20/33/new-year-5291766_1280.jpg" alt="Yol ayrımında farklı yönleri gösteren tabela"><img src="https://cdn.pixabay.com/photo/2024/01/10/16/20/woman-8499932_1280.jpg" alt="Çalışma masasında not alan bir kadın"></div>
+
+<h2 id="k2">2025'Te Değişen Ne?</h2>
+<p>MEB Özel Öğretim Kurumları Yönetmeliği'nde 3 Ocak 2025 tarihli Resmî Gazete'de (S. 32771, mükerrer) yapılan
+değişiklikle, PDR mezunlarına özel rehberlik ve psikolojik danışma merkezi açma yolu tanındı.
+<span class="badge">Olası</span></p>
+<p>Bu değişikliğin pratik önemi, internetteki bilgiyi ikiye bölmesi. PDR içeriklerinin büyük bölümü bu tarihten
+önce yazıldı ve hâlâ “PDR mezunu merkez açamaz” diyor. Bir bilgiye güvenmeden önce yazının tarihine bakmak,
+bu alanda en işe yarar alışkanlık.</p>
+<div class="pull">Eğitim mevzuatı ile sağlık mevzuatı iki ayrı kapıdır. Hangi kapıdan geçmek istediğinizi bilmeden
+hangi belgeye ihtiyacınız olduğunu bilemezsiniz.</div>
+
+<h2 id="k3">Danıştay Kararı Ve Sistem Değişikliği</h2>
+<div class="g2" style="margin:26px 0">
+  <div class="card card--danger"><span class="card__k">Doğrudan İlgilendiren</span><h3>Danıştay'ın 2022 Kararı</h3>
+  <p>Psikoloji mezunlarının pedagojik formasyon eğitimiyle Rehberlik alanına atanma yolu durduruldu. Pratik sonuç:
+  rehber öğretmenlik fiilen PDR mezunlarına ait bir alan. <span class="badge badge--k">Kesin</span></p></div>
+  <div class="card card--warn"><span class="card__k">Sistem Değişikliği</span><h3>KPSS Dönemi Bitti</h3>
+  <p>2026 itibarıyla öğretmen alımları MEB Akademi ve AGS üzerinden yürüyor; eski KPSS taban puanları yeni sınavla
+  birebir karşılaştırılamaz. Kaynaklar taban puanda birbiriyle de çelişiyor, bu yüzden burada taban puan verilmiyor —
+  MEB'in kendi atama duyurusundan bakın. <span class="badge badge--k">Kesin</span></p></div>
+</div>
+
+<h2 id="k4">Hangi Kol Hangi Hazırlığı İster</h2>
+<ul class="kv">
+<li><b>A — Kamu / Eğitim</b><span>Sınav hazırlığı; alan bilgisi ve mevzuat. Hazırlık genellikle dördüncü sınıfta yoğunlaşıyor.</span></li>
+<li><b>B — Kamu / Sosyal</b><span>KPSS genel yetenek-genel kültür ağırlıklı hazırlık; kadro duyurularını düzenli takip etmek.</span></li>
+<li><b>C — Özel sektör</b><span>Staj, referans, mülakat. Hazırlık dört yıla yayılıyor; son yıla sıkışmıyor.</span></li>
+<li><b>D — Akademi</b><span>ALES, yabancı dil, not ortalaması. Üçünün de erken başlaması gerekiyor.</span></li>
+<li><b>E — Serbest</b><span>Hangi kapıyı hedeflediğinize göre klinik psikoloji YL, aile danışmanlığı YL/sertifika ya da MEB Özel Öğretim mevzuatı.</span></li>
+</ul>
+<h2 id="kaynakca-kariyer">Kaynakça</h2>
+<ol class="refs">
+<li>1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun, Ek Madde 13.</li>
+<li>Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği'nde Değişiklik, T.C. Resmî Gazete, 03.01.2025, S. 32771 (Mükerrer).</li>
+<li>Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında Yönetmelik, T.C. Resmî Gazete, 29.03.2025, S. 32856.</li>
+<li>Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik, T.C. Resmî Gazete, 12.11.2025, S. 33075.</li>
+<li>Millî Eğitim Bakanlığı Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği, T.C. Resmî Gazete, 14.08.2020. (10.11.2017 tarihli önceki yönetmeliğin yerini almıştır.)</li>
+<li>Yükseköğretim Kurulu — YÖK Lisans Atlası, Rehberlik ve Psikolojik Danışmanlık.</li>
+<li>ÖSYM — YKS Yükseköğretim Programları ve Kontenjanları Kılavuzu.</li>
+<li>Millî Eğitim Bakanlığı öğretmen atama duyuruları ve MEB Akademi / AGS düzenlemeleri.</li>
+<li>6698 sayılı Kişisel Verilerin Korunması Kanunu.</li>
+</ol>
+<p class="stamp">Son güncelleme 24 Ağustos 2026 · Veri tarihi 2026-08</p><div class="nextnav"><a class="btn btn--ghost" href="#dortyil" data-go="dortyil">← Önceki Bölüm: Dört Yıl Ne Okuyorsun</a><a class="btn" href="#yukseklisans" data-go="yukseklisans">Sonraki Bölüm: Yüksek Lisans Yol Ayrımı →</a></div></article><aside class="aside"><div class="asidebox"><h4>PDR Rehberi</h4><ul class="asidenav"><li><a href="#beklenti" data-go="beklenti">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer" class="is-active">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans">Yüksek Lisans Yol Ayrımı</a></li></ul></div><div class="asidebox"><h4>Referans</h4><ul class="asidenav"><li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li><li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li><li><a href="#yazilar" data-go="yazilar">Yazılar</a></li></ul></div><div class="asidebox"><h4>Güven Etiketleri</h4><p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanır.</p><p style="margin-top:8px"><span class="badge">Olası</span> ikincil kaynaktan derlenmiştir, doğrulanmalıdır.</p><p style="margin-top:8px"><span class="badge badge--v">Varsayım</span> deneyime dayalı yorumdur.</p></div></aside></div></div></div><div class="page" id="yukseklisans" data-title="Yüksek Lisans Yol Ayrımı"><div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span>PDR Rehberi<span>/</span><strong style="color:var(--ink)">Yüksek Lisans Yol Ayrımı</strong></div><h1>Yüksek Lisans Yol Ayrımı</h1><p class="lede">Tek bir “yüksek lisans” yok; birbirinden ciddi biçimde ayrılan üç yol var.</p></div></div><div class="wrap"><div class="layout"><article class="article">
+<div class="toc"><h4>Bu Sayfada</h4><ol>
+<li><a href="#y1">Üç Yol, Üç Yetki</a></li>
+<li><a href="#y2">PDR'den Klinik Kapısı</a></li>
+<li><a href="#y3">Lisans Döneminde Yapılacak Üç Şey</a></li>
+<li><a href="#y4">Tezli Mi Tezsiz Mi</a></li>
+</ol></div>
+
+<figure class="figfull"><img src="https://cdn.pixabay.com/photo/2016/03/26/22/21/books-1281581_1280.jpg" alt="Kütüphane rafında sıralanmış kitaplar"><figcaption>Yanlış yolu seçmek, iki yılı hedeflemediğiniz bir yetkiye harcamak demektir.</figcaption></figure>
+
+<h2 id="y1">Üç Yol, Üç Yetki</h2>
+<p>Lisans bitince önünüzde tek bir kapı değil, üç ayrı kapı duruyor. Aralarındaki fark ders içeriğinden çok,
+sonunda hangi yetkinin doğduğu.</p>
+
+<div class="tablewrap"><div class="tablescroll"><table>
+<thead><tr><th>Yol</th><th>Ne açar</th><th>Ne açmaz</th><th>Güven</th></tr></thead><tbody>
+<tr><td><strong>Klinik psikoloji YL</strong></td><td>Klinik psikolog unvanı; kendi adına ruhsatlı birim açma yolu</td><td>Tanı ve reçete — bunlar yalnızca hekimde</td><td><span class="badge badge--k">Kesin</span></td></tr>
+<tr><td><strong>PDR / Eğitim bilimleri YL</strong></td><td>Akademi yolu; atamada ek puan; alan derinliği</td><td>Serbest klinik çalışma yetkisi</td><td><span class="badge">Olası</span></td></tr>
+<tr><td><strong>Aile danışmanlığı YL / sertifika</strong></td><td>Aile danışma merkezi yolu</td><td>Klinik psikolog unvanı</td><td><span class="badge">Olası</span></td></tr>
+</tbody></table></div></div>
+
+<h2 id="y2">PDR'den Klinik Kapısı</h2>
+<div class="card card--brand"><span class="card__k">Kritik Bilgi</span>
+<p>1219 sayılı Kanun'un Ek 13. maddesi, klinik psikolog olma yolunu psikoloji lisansının yanı sıra
+<strong>PDR lisansına da</strong> açıyor. Yani “ben PDR'ciyim, o kapı bana kapalı” doğru değil; yol daha uzun,
+ama kapalı değil. <span class="badge badge--k">Kesin</span></p></div>
+<p>Bu bilgi, bölümü seçerken en çok gözden kaçan noktalardan biri. Asıl hedefi klinik alan olan bir aday, PDR'yi
+kapalı bir kapı sanıp listeden çıkarabiliyor; oysa fark, dört yıl değil altı-yedi yıllık bir plan yapmak.</p>
+
+<div class="figsplit"><img src="https://cdn.pixabay.com/photo/2015/05/31/15/14/woman-792162_1280.jpg" alt="Not defterine yazan bir el"><img src="https://cdn.pixabay.com/photo/2014/08/08/21/03/bookshelf-413705_1280.jpg" alt="Ahşap kitaplık rafları"></div>
+
+<h2 id="y3">Lisans Döneminde Yapılacak Üç Şey</h2>
+<div class="g3" style="margin:24px 0">
+  <div class="card"><span class="card__k">01</span><h3>ALES Ve Yabancı Dil</h3>
+  <p>Klinik psikoloji yüksek lisansına başvurunun ön kapısı. Dördüncü sınıfta başlanacak iş değil; ikinci sınıfta
+  bir dil sınavı planı yapmak, mezuniyet yılını rahatlatıyor.</p></div>
+  <div class="card"><span class="card__k">02</span><h3>Not Ortalaması</h3>
+  <p>Kontenjanı çok dar programlarda ilk eleme kriteri oluyor. Birinci sınıf notları da bu ortalamanın içinde
+  olduğu için, “sonra toparlarım” yaklaşımı pahalıya mal olabiliyor.</p></div>
+  <div class="card"><span class="card__k">03</span><h3>Kurum Deneyimi</h3>
+  <p>Hangi yolu seçerseniz seçin, staj ve gönüllü kurum deneyimi hem başvuruda hem işe girişte sayılıyor. Bir
+  kurumda süreklilik, birkaç kurumda kısa görünmekten daha değerli.</p></div>
+</div>
+
+<h2 id="y4">Tezli Mi Tezsiz Mi</h2>
+<p>Genel çerçeve şu: akademiye devam etme ihtimali olan herkes için tezli program daha güvenli, çünkü doktoraya
+geçiş tezli programı şart koşuyor. Tezsiz program daha kısa ve daha esnek; ama ileride yön değiştirmek isterseniz
+bir adımı yeniden atmanız gerekebiliyor. <span class="badge">Olası</span> Kesin şartlar programdan programa
+değiştiği için, başvurmayı düşündüğünüz enstitünün kendi yönergesini okumanız gerekir.</p>
+<h2 id="kaynakca-yukseklisans">Kaynakça</h2>
+<ol class="refs">
+<li>1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun, Ek Madde 13.</li>
+<li>Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği'nde Değişiklik, T.C. Resmî Gazete, 03.01.2025, S. 32771 (Mükerrer).</li>
+<li>Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında Yönetmelik, T.C. Resmî Gazete, 29.03.2025, S. 32856.</li>
+<li>Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik, T.C. Resmî Gazete, 12.11.2025, S. 33075.</li>
+<li>Millî Eğitim Bakanlığı Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği, T.C. Resmî Gazete, 14.08.2020. (10.11.2017 tarihli önceki yönetmeliğin yerini almıştır.)</li>
+<li>Yükseköğretim Kurulu — YÖK Lisans Atlası, Rehberlik ve Psikolojik Danışmanlık.</li>
+<li>ÖSYM — YKS Yükseköğretim Programları ve Kontenjanları Kılavuzu.</li>
+<li>Millî Eğitim Bakanlığı öğretmen atama duyuruları ve MEB Akademi / AGS düzenlemeleri.</li>
+<li>6698 sayılı Kişisel Verilerin Korunması Kanunu.</li>
+</ol>
+<p class="stamp">Son güncelleme 24 Ağustos 2026 · Veri tarihi 2026-08</p><div class="nextnav"><a class="btn btn--ghost" href="#kariyer" data-go="kariyer">← Önceki Bölüm: Kariyer Haritası</a><a class="btn" href="#unvanlar" data-go="unvanlar">Sonraki Bölüm: Unvanlar Ve Yetkiler →</a></div></article><aside class="aside"><div class="asidebox"><h4>PDR Rehberi</h4><ul class="asidenav"><li><a href="#beklenti" data-go="beklenti">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans" class="is-active">Yüksek Lisans Yol Ayrımı</a></li></ul></div><div class="asidebox"><h4>Referans</h4><ul class="asidenav"><li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li><li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li><li><a href="#yazilar" data-go="yazilar">Yazılar</a></li></ul></div><div class="asidebox"><h4>Güven Etiketleri</h4><p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanır.</p><p style="margin-top:8px"><span class="badge">Olası</span> ikincil kaynaktan derlenmiştir, doğrulanmalıdır.</p><p style="margin-top:8px"><span class="badge badge--v">Varsayım</span> deneyime dayalı yorumdur.</p></div></aside></div></div></div><div class="page" id="unvanlar" data-title="Unvanlar Ve Yetkiler">
+<div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span><strong style="color:var(--ink)">Unvanlar Ve Yetkiler Karşılaştırması</strong></div><h1>Unvanlar Ve Yetkiler Karşılaştırması</h1><p class="lede">Psikolog, psikolojik danışman ve klinik psikolog gündelik konuşmada birbirinin yerine kullanılıyor. Mevzuatta kullanılmıyor — ve fark, kimin ne yapabildiğini belirliyor.</p></div></div>
+<div class="wrap"><div class="layout"><article class="article">
+
+<div class="toc"><h4>Bu Sayfada</h4><ol>
+<li><a href="#u1">Dört Unvan, Dört Yetki</a></li>
+<li><a href="#u2">İki Soru Birbirine Karıştırılıyor</a></li>
+<li><a href="#u3">PDR Mi, Psikoloji Mi</a></li>
+<li><a href="#u4">Mevzuat Kronolojisi</a></li>
+<li><a href="#u5">Bir Uzmana Başvururken Neye Bakmalı</a></li>
+<li><a href="#u6">Alan Sözlüğü</a></li>
+<li><a href="#u7">Doğrulama İçin Resmî Kaynaklar</a></li>
+</ol></div>
+
+<figure class="figfull"><img src="https://cdn.pixabay.com/photo/2014/08/08/21/03/bookshelf-413705_1280.jpg" alt="Ahşap kitaplık rafları"><figcaption>Unvan farkı bir nezaket meselesi değil, bir yetki meselesidir.</figcaption></figure>
+
+<h2 id="u1">Dört Unvan, Dört Yetki</h2>
+<p>Aşağıdaki tablo bir üstünlük sıralaması değil. Her unvanın kendi alanı, kendi eğitimi ve kendi sınırı var;
+tablo yalnızca bu sınırların nerede çizildiğini gösteriyor.</p>
+
+<div class="tablewrap"><div class="tablescroll"><table>
+<thead><tr><th>Unvan</th><th>Nasıl alınır</th><th>Kendi adına ruhsatlı birim</th><th>Tanı / reçete</th></tr></thead><tbody>
+<tr><td><strong>Psikolojik Danışman</strong></td><td>PDR lisansı</td><td>Hayır — bağımsız psikoterapi gri alan</td><td>Hayır</td></tr>
+<tr><td><strong>Psikolog</strong></td><td>Psikoloji lisansı</td><td>Hayır — 2025 yönetmeliğinde sağlık meslek mensubu listesine alınmadı</td><td>Hayır</td></tr>
+<tr><td><strong>Klinik Psikolog</strong></td><td>Psikoloji <em>veya</em> PDR lisansı + klinik psikoloji tezli yüksek lisansı</td><td>Evet — mevzuat çerçevesinde</td><td>Hayır</td></tr>
+<tr><td><strong>Psikiyatrist</strong></td><td>Tıp fakültesi + psikiyatri uzmanlığı</td><td>Evet</td><td>Evet</td></tr>
+</tbody></table></div></div>
+<p class="tnote">Veri tarihi 2026-08.</p>
+
+<h2 id="u2">İki Soru Birbirine Karıştırılıyor</h2>
+<p><strong>Kim tanı koyup ilaç yazabilir?</strong> Yalnızca hekim. Hukuki dayanağı 1219 sayılı Kanun ve 2011'de
+eklenen Ek Madde 13. Psikoloji de okusanız, PDR de okusanız, hatta klinik yüksek lisans da yapsanız bu kapı
+açılmıyor. <span class="badge badge--k">Kesin</span></p>
+<p><strong>Kim terapi yapabilir?</strong> 29 Mart 2025 tarihli Sağlık Meslek Mensuplarının Serbest Meslek İcrası
+Hakkında Yönetmelik'ten sonra terapi yetkisi fiilen klinik yüksek lisansa bağlandı; kendi adına ruhsatlı birim
+açma yetkisi klinik psikolog unvanına tanınmış durumda. <span class="badge badge--k">Kesin</span></p>
+<div class="pull">Tanı ve reçete hekimin; ruhsatlı serbest çalışma klinik psikoloğun; okul rehberliği psikolojik
+danışmanın alanı. Üçü birbirinin yerine geçmiyor.</div>
+
+<div class="figsplit"><img src="https://cdn.pixabay.com/photo/2012/02/22/20/08/classroom-15593_1280.jpg" alt="Derste not tutan üniversite öğrencileri"><img src="https://cdn.pixabay.com/photo/2017/07/15/22/07/library-2507902_1280.jpg" alt="Yüksek tavanlı tarihi kütüphane salonu"></div>
+
+<h2 id="u3">PDR Mi, Psikoloji Mi</h2>
+<p>Adaydan en çok gelen soru bu. İki bölüm arasındaki en büyük fark ders içeriği değil, hangi kapıların doğrudan
+açıldığı. Aşağıdaki tabloyu hedefinizden geriye doğru okuyun: önce ne olmak istediğinizi belirleyin, sonra hangi
+satırın size uyduğuna bakın.</p>
+<div class="tablewrap"><div class="tablescroll"><table>
+<thead><tr><th>Hedef</th><th>PDR</th><th>Psikoloji</th></tr></thead><tbody>
+<tr><td>Okulda rehber öğretmen olmak</td><td>Doğrudan yol</td><td>Kapalı — Danıştay'ın 2022 kararıyla formasyon yolu durduruldu</td></tr>
+<tr><td>Klinik psikolog olmak</td><td>Klinik psikoloji YL ile açık</td><td>Klinik psikoloji YL ile açık</td></tr>
+<tr><td>İnsan kaynakları / kurum</td><td>Açık</td><td>Açık</td></tr>
+<tr><td>Akademi</td><td>Açık</td><td>Açık</td></tr>
+<tr><td>Deneysel / bilişsel psikoloji araştırması</td><td>Dolaylı</td><td>Doğrudan yol</td></tr>
+<tr><td>RAM'da çalışmak</td><td>Doğrudan yol</td><td>Dolaylı</td></tr>
+</tbody></table></div></div>
+
+<div class="card card--danger" style="margin:28px 0"><span class="card__k">En Sık Yapılan Hata</span>
+<h3>“Psikoloji Okurum, Sonra Formasyon Alırım”</h3>
+<p>Bu plan artık geçerli değil. Bilgi internette hâlâ çok yaygın ve güncelliğini yitirmiş durumda.
+<span class="badge badge--k">Kesin</span></p></div>
+
+<h2 id="u4">Mevzuat Kronolojisi</h2>
+<p>Alanın son yıllardaki çerçevesini tek bir listede görmek, hangi yazının hangi döneme ait olduğunu anlamayı
+kolaylaştırıyor.</p>
+<ul class="kv">
+<li><b>1219 sayılı Kanun</b><span>Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun. 2011'de eklenen Ek Madde 13, tanı ve reçete yetkisini hekime bağlıyor ve klinik psikolog tanımını içeriyor.</span></li>
+<li><b>14.08.2020</b><span>MEB Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği — okul rehberlik servislerinin ve RAM'ların güncel çerçevesi. 10.11.2017 tarihli yönetmeliğin yerini almıştır. <span class="badge">Olası</span></span></li>
+<li><b>2022</b><span>Danıştay kararı — psikoloji mezunlarının formasyonla Rehberlik alanına atanma yolu durduruldu.</span></li>
+<li><b>03.01.2025</b><span>MEB Özel Öğretim Kurumları Yönetmeliği değişikliği (RG 32771 mükerrer) — PDR mezunlarına özel psikolojik danışma merkezi yolu.</span></li>
+<li><b>29.03.2025</b><span>Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında Yönetmelik (RG 32856) — ruhsatlı birim yetkisi.</span></li>
+<li><b>12.11.2025</b><span>Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik (RG 33075) — reklam yasağı ve tanıtım sınırları.</span></li>
+<li><b>2026</b><span>Öğretmen alımlarında KPSS döneminin sona ermesi; MEB Akademi ve AGS düzeni.</span></li>
+</ul>
+
+<h2 id="u5">Bir Uzmana Başvururken Neye Bakmalı</h2>
+<p>Bu bölüm aday için değil, okuyucu için. Bir destek arayışındaysanız, unvan farkını bilmek doğru kapıyı bulmanızı
+kolaylaştırır.</p>
+<ul>
+<li><strong>Unvanın kendisi yazılı mı?</strong> “Uzman” gibi genel ifadeler yerine psikolog, klinik psikolog,
+psikolojik danışman veya psikiyatrist gibi tanımlı bir unvan aranmalı.</li>
+<li><strong>Kurumun ruhsatı hangi bakanlıktan?</strong> Sağlık Bakanlığı ruhsatı ile MEB ruhsatı farklı hizmet
+tanımlarına karşılık geliyor.</li>
+<li><strong>İlaç ve tanı söz konusuysa</strong> başvurulacak yer psikiyatri; bu yetki başka hiçbir unvanda yok.
+<span class="badge badge--k">Kesin</span></li>
+</ul>
+
+
+<h2 id="u6">Alan Sözlüğü</h2>
+<p>Bu terimler PDR ile ilgili yazılarda sürekli geçiyor ama çoğu yerde açıklanmadan kullanılıyor. Aşağıdaki liste,
+bir adayın alanla ilgili bir metni okurken takılmaması için hazırlandı.</p>
+<ul class="kv">
+<li><b>PDR</b><span>Rehberlik ve Psikolojik Danışmanlık. Eğitim fakültelerinde okutulan dört yıllık lisans programı.</span></li>
+<li><b>Psikolojik Danışman</b><span>PDR lisansını tamamlayan kişinin resmî unvanı. Millî Eğitim Bakanlığı kadrolarında “rehber öğretmen” olarak da anılır.</span></li>
+<li><b>Rehber Öğretmen</b><span>Okulda görev yapan psikolojik danışmanın MEB mevzuatındaki karşılığı. Aynı kişinin kurumsal unvanı.</span></li>
+<li><b>RAM</b><span>Rehberlik ve Araştırma Merkezi. İl ve ilçelerde çalışan, okullardaki rehberlik hizmetlerini koordine eden MEB kurumu.</span></li>
+<li><b>Süpervizyon</b><span>Yapılan görüşmenin daha deneyimli biri tarafından gözden geçirilmesi. Uygulama derslerinin merkezinde yer alır.</span></li>
+<li><b>Gelişimsel ve önleyici rehberlik</b><span>Sorun çıktıktan sonra müdahale etmek yerine, sorunun çıkmasını azaltacak yapıyı kurmayı hedefleyen yaklaşım.</span></li>
+<li><b>Eşduyum yorgunluğu</b><span>Sürekli zorlayıcı hikâyelere maruz kalan yardım meslekleri çalışanlarında görülebilen yorgunluk hâli.</span></li>
+<li><b>ALES</b><span>Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı. Tezli yüksek lisans ve doktora başvurularının ön koşulu.</span></li>
+<li><b>AGS</b><span>Öğretmen alımlarında KPSS'nin yerini alan sınav düzeni. 2026 itibarıyla MEB Akademi ile birlikte yürüyor. <span class="badge badge--k">Kesin</span></span></li>
+<li><b>ÖABT</b><span>Öğretmenlik Alan Bilgisi Testi. Branş bilgisinin ölçüldüğü bölüm.</span></li>
+<li><b>Klinik Psikolog</b><span>Psikoloji veya PDR lisansı üzerine klinik psikoloji tezli yüksek lisansı tamamlayarak kazanılan unvan.</span></li>
+<li><b>SMHB</b><span>Sağlık Meslek Hizmet Birimi. Sağlık mevzuatı kapsamında ruhsatlandırılan çalışma biriminin adı.</span></li>
+</ul>
+
+<h2 id="u7">Doğrulama İçin Resmî Kaynaklar</h2>
+<p>Bu sitedeki hiçbir bilgi tek başına yeterli sayılmamalı. Aşağıdaki adresler, buradaki iddiaları birinci elden
+kontrol edebileceğiniz kaynaklardır.</p>
+<ul class="kv">
+<li><b>Resmî Gazete</b><span><a href="https://www.resmigazete.gov.tr" target="_blank" rel="noopener">resmigazete.gov.tr</a> — kanun ve yönetmeliklerin asıl metni.</span></li>
+<li><b>YÖK Lisans Atlası</b><span><a href="https://yokatlas.yok.gov.tr" target="_blank" rel="noopener">yokatlas.yok.gov.tr</a> — kontenjan, taban puan ve program bilgileri.</span></li>
+<li><b>ÖSYM</b><span><a href="https://www.osym.gov.tr" target="_blank" rel="noopener">osym.gov.tr</a> — YKS ve ALES kılavuzları, sınav takvimi.</span></li>
+<li><b>MEB Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü</b><span><a href="https://orgm.meb.gov.tr" target="_blank" rel="noopener">orgm.meb.gov.tr</a> — rehberlik mevzuatı ve programlar.</span></li>
+<li><b>Türk PDR Derneği</b><span><a href="https://pdr.org.tr" target="_blank" rel="noopener">pdr.org.tr</a> — meslek örgütünün duyuruları ve etik çerçevesi.</span></li>
+</ul>
+<div class="card card--warn"><span class="card__k">Uyarı</span>
+<p>İnternette dolaşan atama sayıları ve taban puanlar kaynaktan kaynağa değişiyor; bu sitede yalnızca doğrulanabilen
+rakamlar veri tarihiyle birlikte verilmiştir. Bir rakamı esas alacaksanız, MEB'in kendi duyurusundan ya da YÖK
+Atlas'tan teyit edin. <span class="badge">Olası</span></p></div>
+
+<h2 id="kaynakca-unvanlar">Kaynakça</h2>
+<ol class="refs">
+<li>1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun, Ek Madde 13.</li>
+<li>Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği'nde Değişiklik, T.C. Resmî Gazete, 03.01.2025, S. 32771 (Mükerrer).</li>
+<li>Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında Yönetmelik, T.C. Resmî Gazete, 29.03.2025, S. 32856.</li>
+<li>Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik, T.C. Resmî Gazete, 12.11.2025, S. 33075.</li>
+<li>Millî Eğitim Bakanlığı Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği, T.C. Resmî Gazete, 14.08.2020. (10.11.2017 tarihli önceki yönetmeliğin yerini almıştır.)</li>
+<li>Yükseköğretim Kurulu — YÖK Lisans Atlası, Rehberlik ve Psikolojik Danışmanlık.</li>
+<li>ÖSYM — YKS Yükseköğretim Programları ve Kontenjanları Kılavuzu.</li>
+<li>Millî Eğitim Bakanlığı öğretmen atama duyuruları ve MEB Akademi / AGS düzenlemeleri.</li>
+<li>6698 sayılı Kişisel Verilerin Korunması Kanunu.</li>
+</ol>
+<p class="stamp">Son güncelleme 24 Ağustos 2026 · Veri tarihi 2026-08</p>
+<div class="nextnav"><a class="btn btn--ghost" href="#yukseklisans" data-go="yukseklisans">← Önceki Bölüm: Yüksek Lisans Yol Ayrımı</a>
+<a class="btn" href="#arac" data-go="arac">Sonraki Bölüm: Karar Destek Aracı →</a></div>
+</article><aside class="aside"><div class="asidebox"><h4>PDR Rehberi</h4><ul class="asidenav"><li><a href="#beklenti" data-go="beklenti">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans">Yüksek Lisans Yol Ayrımı</a></li></ul></div><div class="asidebox"><h4>Referans</h4><ul class="asidenav"><li><a href="#unvanlar" data-go="unvanlar" class="is-active">Unvanlar Ve Yetkiler Karşılaştırması</a></li><li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li><li><a href="#yazilar" data-go="yazilar">Yazılar</a></li></ul></div><div class="asidebox"><h4>Güven Etiketleri</h4><p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanır.</p><p style="margin-top:8px"><span class="badge">Olası</span> ikincil kaynaktan derlenmiştir, doğrulanmalıdır.</p><p style="margin-top:8px"><span class="badge badge--v">Varsayım</span> deneyime dayalı yorumdur.</p></div></aside></div></div></div><div class="page" id="arac" data-title="Karar Destek Aracı">
+<div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span><strong style="color:var(--ink)">Karar Destek Aracı</strong></div><h1>Karar Destek Aracı</h1><p class="lede">On soru. Her seçiminizden sonra o seçimin mevzuattaki ya da verideki karşılığını göreceksiniz. Sonunda tek sayfalık, yazdırılabilir bir karar notu çıkıyor.</p></div></div>
+<div class="wrap" style="padding:48px 0 80px">
+<figure class="figfull" style="margin-top:0"><img src="https://cdn.pixabay.com/photo/2020/06/12/20/33/new-year-5291766_1280.jpg" alt="Yol ayrımında farklı yönleri gösteren tabela" style="aspect-ratio:21/7"></figure>
+<div class="g2" style="margin-bottom:32px">
+  <div class="card card--danger"><span class="card__k">Bu Araç Ne Değildir</span>
+  <p>Bir test değil. Puan vermiyor, seviye belirlemiyor, kişilik ya da yatkınlık ölçmüyor, size bir bölüm
+  önermiyor. Doğrulanmış bir ölçek değildir ve öyleymiş gibi kullanılmamalıdır. Amacı yalnızca, verdiğiniz her
+  cevabın karşısına o cevabın gerçek dünyadaki karşılığını koymak.</p></div>
+  <div class="card card--ok"><span class="card__k">Gizlilik</span>
+  <p>Yanıtlarınız tarayıcınızdan çıkmıyor. Sunucuya gönderilmiyor, kaydedilmiyor, kimseyle paylaşılmıyor.
+  Sayfayı kapattığınızda siliniyor. Çıkan karar notunu yazdırabilir ya da ailenizle birlikte okuyabilirsiniz.</p></div>
+</div>
+<div class="tool">
+  <div class="tool__bar"><span class="tool__s" id="toolStep">Soru 1 / 10</span>
+  <div class="tool__m" aria-hidden="true"><div class="tool__f" id="toolFill"></div></div></div>
+  <div class="tool__b" id="toolBody" aria-live="polite"></div>
+</div>
+<p class="stamp">Son güncelleme 24 Ağustos 2026 · Veri tarihi 2026-08</p>
+</div></div><div class="page" id="yazilar" data-title="Yazılar">
+<div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span><strong style="color:var(--ink)">Yazılar</strong></div><h1>Yazılar</h1><p class="lede">Tercih döneminde ve bölüm boyunca en çok sorulan sorulara verilen kısa, kaynaklı cevaplar. Sayı içeren her cümlenin yanında veri tarihi vardır.</p></div></div>
+<div class="wrap" style="padding:48px 0 80px">
+<p class="lede" style="max-width:72ch;margin-bottom:34px">Yazılar altı başlık altında toplanıyor: mevzuat,
+kariyer, öğrencilik, meslek, etik ve bilgi hijyeni. Hepsinin ortak kuralı aynı — kaynağı gösterilemeyen hiçbir
+sayı ve hiçbir iddia yer almıyor.</p>
+<div class="postlist" id="yaziListesi">
+<article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2014/08/08/21/03/bookshelf-413705_1280.jpg" alt="Ahşap kitaplık rafları"></div>
+<div class="postitem__b"><span class="cat">Mevzuat</span>
+<h3>“Psikolog” İle “Psikolojik Danışman” Farkı Neden Önemli?</h3><p>Gündelik konuşmada bu iki kelime birbirinin yerine kullanılıyor; mevzuatta kullanılmıyor. Aradaki fark bir nezaket meselesi değil, doğrudan bir yetki meselesi: kimin ruhsatlı birim açabildiğini, kimin okulda rehber öğretmen olarak atanabildiğini ve bir sorun karşısında kime başvurulması gerektiğini bu ayrım belirliyor. Bölüm seçen aday için de, destek arayan okuyucu için de bilinmesi gereken ilk şey bu.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Fark üç yerde ortaya çıkıyor. Birincisi, kimin kendi adına ruhsatlı bir birim açabildiğinde. İkincisi, kimin
+okulda rehber öğretmen olarak atanabildiğinde. Üçüncüsü de, bir sorun karşısında kime yönlendirilmeniz
+gerektiğinde.</p>
+<p>Aday için pratik sonucu şu: bölüm seçerken “ikisi de aynı kapıya çıkar” varsayımıyla hareket ederseniz, dört yıl
+sonra hedeflediğiniz kapının kapalı olduğunu görebilirsiniz. Tanı ve reçete yetkisinin yalnızca hekimde olduğunu da
+baştan bilmek gerekiyor; bu, hangi lisansı okursanız okuyun değişmiyor. <span class="badge badge--k">Kesin</span></p>
+<p>Okuyucu için pratik sonucu ise doğru kapıyı bulmak. Destek arayışındaysanız, karşınızdaki kişinin unvanının
+tanımlı olması — “uzman” gibi genel bir ifade değil — sizin için bir güvence.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2020/06/12/20/33/new-year-5291766_1280.jpg" alt="Yol ayrımında farklı yönleri gösteren tabela"></div>
+<div class="postitem__b"><span class="cat">Kariyer</span>
+<h3>Atanamazsam Ne Olur? Soru Tercihten Önce Sorulmalı</h3><p>Bölüme yılda yaklaşık üç bin kişi giriyor; son KPSS döneminde MEB'in Rehberlik branşına ayırdığı kadro ise 377'ydi. Bu iki sayı yan yana konduğunda atanmanın bir plan değil bir ihtimal olduğu görünüyor. Bu, bölümü seçmemek için bir gerekçe değil — ikinci bir yol düşünmeden seçmemek için bir gerekçe. Aradaki fark yetenek değil, zamanlama.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Bu iki sayıyı yan yana koyduğunuzda, atanmanın bir plan değil bir ihtimal olduğu görünüyor. Bu, bölümü
+seçmemek için bir gerekçe değil — bir B planı olmadan seçmemek için bir gerekçe. <span class="badge">Olası</span></p>
+<p>B planı üç yerden birinde olabilir: özel sektör, lisansüstü üzerinden farklı bir yetki alanı, ya da diğer kamu
+kurumları. Fark şu: B planını tercih ederken kuran öğrenci dört yılı ona göre geçiriyor — hangi dersi ciddiye
+alacağını, nerede staj yapacağını, ALES'e ne zaman başlayacağını biliyor.</p>
+<p>Mezun olduktan sonra B planı arayan öğrenci ise sıfırdan başlıyor. Aradaki fark yetenek değil, zamanlama.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2017/07/15/22/07/library-2507902_1280.jpg" alt="Yüksek tavanlı tarihi kütüphane salonu"></div>
+<div class="postitem__b"><span class="cat">Mevzuat</span>
+<h3>2025'Te Değişen Mevzuat PDR Mezunu İçin Ne Demek?</h3><p>2025, PDR mezunlarını doğrudan ilgilendiren iki ayrı düzenlemenin yılı oldu ve bu iki düzenleme farklı bakanlıkların kapısını tarif ediyor. Biri eğitim mevzuatı üzerinden özel psikolojik danışma merkezi yolunu açtı, diğeri sağlık mevzuatı üzerinden ruhsatlı birim yetkisini klinik psikolog unvanına bağladı. İkisini karıştırmak, hangi belgeye ihtiyacınız olduğunu yanlış hesaplamanıza yol açıyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Ocak'ta MEB Özel Öğretim Kurumları Yönetmeliği'ndeki değişiklikle PDR mezunlarına özel rehberlik ve psikolojik
+danışma merkezi açma yolu tanındı. Mart'ta ise Sağlık Meslek Mensuplarının Serbest Meslek İcrası Hakkında
+Yönetmelik yayımlandı ve kendi adına ruhsatlı sağlık birimi açma yetkisi klinik psikolog unvanına bağlandı.</p>
+<p>İkisi çelişmiyor; biri eğitim mevzuatı, diğeri sağlık mevzuatı. Yani hangi kapıdan geçmek istediğiniz, hangi
+belgeye ihtiyacınız olduğunu belirliyor.</p>
+<p>Asıl uyarı şu: internetteki PDR içeriklerinin büyük bölümü bu iki düzenlemeden önce yazıldı. Bir bilgiye
+güvenmeden önce yazının tarihine bakın; alanın son beş yılı, bilginin raf ömrünün ne kadar kısaldığını gösteriyor.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2016/11/19/15/18/woman-1839798_1280.jpg" alt="Kütüphanede koltukta oturup kitap okuyan bir kadın"></div>
+<div class="postitem__b"><span class="cat">Öğrencilik</span>
+<h3>Üçüncü Sınıf: Bölümü Sevip Sevmediğinizi Anladığınız Yıl</h3><p>İlk iki yıl okumakla geçiyor; üçüncü yılda ilk kez gerçek bir görüşme yapıyorsunuz ve bu görüşme genellikle kaydedilip süpervizyonda satır satır dinleniyor. Bölümü sevip sevmediğinizi sınav notlarınızdan değil, tam olarak burada anlıyorsunuz. Bu yüzden ilk iki yılda yaşanan “galiba yanlış bölümdeyim” hissi, kararın kendisi sayılmamalı.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Bu görüşmeler genellikle kaydediliyor ve süpervizyonda birlikte dinleniyor. Kendi sesinizi dinlemek,
+verdiğiniz sessizliği, kaçırdığınız cümleyi, çok erken sorduğunuz soruyu görmek — dört yılın en zorlayıcı ve en
+öğretici kısmı burası. <span class="badge badge--v">Varsayım</span></p>
+<p>Bölümü sevip sevmeyeceğinizi sınav notlarınızdan değil, bu deneyimden anlayacaksınız. İlk iki yılda “galiba
+yanlış bölümdeyim” hissi yaşamak, kararın kendisi anlamına gelmiyor; çünkü bölümün asıl işi henüz başlamamış
+oluyor.</p>
+<p>Tersi de doğru: ilk iki yılı çok severek geçirip üçüncü yılda zorlanan öğrenci de var. Bu da bir başarısızlık
+değil, bir bilgi. Alanın hangi kolunun size uyduğunu daraltıyor.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2012/02/22/20/08/classroom-15593_1280.jpg" alt="Derste not tutan üniversite öğrencileri"></div>
+<div class="postitem__b"><span class="cat">Tercih</span>
+<h3>PDR Mi Psikoloji Mi? Soruyu Doğru Sormanın Yolu</h3><p>Bu iki bölüm arasında seçim yaparken karşılaştırılması gereken şey ders listeleri değil, mezuniyetten sonra hangi kapıların doğrudan açıldığı. Soruyu “hangi bölümü daha çok seviyorum” diye sorduğunuzda cevap kişisel kalıyor; “beş yıl sonra hangi işi yapıyor olmak istiyorum” diye sorduğunuzda cevap netleşiyor. Bu yazı, üç farklı hedef için üç farklı cevap veriyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Soruyu şöyle çevirin: “Hangi bölümü daha çok seviyorum?” yerine “Beş yıl sonra hangi işi yapıyor olmak
+istiyorum?” Cevap okulda rehber öğretmenlikse, PDR doğrudan yol; psikoloji için o kapı Danıştay'ın 2022 kararından
+sonra kapalı. <span class="badge badge--k">Kesin</span></p>
+<p>Cevap klinik alan ise iki bölüm de aynı noktaya çıkıyor: klinik psikoloji tezli yüksek lisansı. Cevap deneysel
+ya da bilişsel psikoloji araştırmasıysa psikoloji doğrudan yol.</p>
+<p>Yani seçim, bölümün adıyla değil hedefle yapılıyor. Hedefi olmayan aday için ikisi de eşit derecede riskli.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2015/05/31/15/14/woman-792162_1280.jpg" alt="Not defterine yazan bir el"></div>
+<div class="postitem__b"><span class="cat">Lisansüstü</span>
+<h3>ALES'e Ne Zaman Başlamalı?</h3><p>Kısa cevap: dördüncü sınıfta değil. Uzun cevap, hangi yolu hedeflediğinize bağlı. ALES ve yabancı dil sınavı, klinik psikoloji yüksek lisansının, akademi yolunun ve tezli programların ortak ön kapısı; ikisinin de ortak özelliği kısa sürede toparlanamaması. Bu yazı, ikinci sınıftan mezuniyete uzanan gerçekçi bir zaman planı öneriyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Klinik psikoloji yüksek lisansı, akademi ve tezli programların ortak ön kapısı ALES. Yabancı dil sınavı da
+çoğu programda isteniyor. Bu iki sınavın ortak özelliği, kısa sürede toparlanamamaları.</p>
+<p>Gerçekçi bir plan şöyle görünüyor: dil çalışmasını ikinci sınıfta arka planda başlatmak, ALES'i üçüncü sınıfın
+sonunda ya da dördüncü sınıfın başında vermek. Böylece mezuniyet yılı yalnızca başvuru ve mülakata kalıyor.
+<span class="badge badge--v">Varsayım</span></p>
+<p>Bir uyarı: sınav geçerlilik süreleri değişebiliyor. Planı yapmadan önce ÖSYM'nin güncel duyurusundan
+kontrol edin.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2016/02/06/06/45/school-1182584_1280.jpg" alt="Boş bir sınıfta sıralanmış öğrenci sandalyeleri"></div>
+<div class="postitem__b"><span class="cat">Öğrencilik</span>
+<h3>Staj Yapacağınız Kurumu Nasıl Seçmelisiniz?</h3><p>Staj çoğu öğrenci tarafından bir ders yükümlülüğü gibi görülüyor; oysa mezuniyet sonrası iş bulmanın en gerçekçi kanallarından biri. Kurumu seçerken bakılması gereken şey adının büyüklüğü değil, size gerçekten iş verilip verilmeyeceği ve orada bir referans ilişkisi kurup kuramayacağınız. Bu yazı, seçim yaparken sorulacak üç somut soruyu sıralıyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Seçim yaparken üç şeye bakmak işe yarıyor: kurumun rehberlik servisinin aktif olup olmadığı, size gerçekten
+iş verilip verilmeyeceği ve orada bir referans ilişkisi kurup kuramayacağınız.</p>
+<p>Adı büyük ama sizi yalnızca izleyici konumunda tutan bir kurum, adı küçük ama sizi sürece dahil eden bir
+kurumdan daha az öğretiyor. <span class="badge badge--v">Varsayım</span></p>
+<p>Bir de süreklilik meselesi var: tek bir kurumda uzun süre görünmek, birkaç kurumda kısa süre görünmekten daha
+güçlü bir referans üretiyor. İşe alım tarafında bakan kişi, sizin ne kadar sürdüğünüze bakıyor.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2024/01/10/16/20/woman-8499932_1280.jpg" alt="Çalışma masasında not alan bir kadın"></div>
+<div class="postitem__b"><span class="cat">Meslek</span>
+<h3>Okul Rehberlik Servisi Gerçekte Ne Yapar?</h3><p>Rehber öğretmenin işi, gündelik algıda sanıldığı gibi yalnızca “sorunlu öğrenciyle konuşmak” değil. Mevzuat hizmeti gelişimsel ve önleyici bir çerçeveye oturtuyor: asıl iş, sorun çıktıktan sonra müdahale etmek değil, sorunun çıkmasını azaltacak yapıyı kurmak. Bireysel görüşme bu işin bir parçası; sınıf rehberlik etkinlikleri, veli görüşmeleri ve yönlendirme ise diğer parçaları.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Okul rehberlik servisinin çerçevesi MEB Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği'nde (14.08.2020) tanımlı. Yönetmelik, hizmeti
+gelişimsel ve önleyici bir çerçeveye oturtuyor: yani asıl iş, sorun çıktıktan sonra müdahale etmek değil, sorunun
+çıkmasını azaltacak yapıyı kurmak. <span class="badge">Olası</span></p>
+<p>Pratikte bu; sınıf rehberlik etkinlikleri, mesleki yönlendirme çalışmaları, veli görüşmeleri, öğretmenlerle iş
+birliği ve gerektiğinde RAM'a yönlendirme anlamına geliyor. Bireysel görüşme bu işin bir parçası, tamamı değil.</p>
+<p>Bölümü seçen adayın bilmesi gereken şey de bu: mesleğin merkezinde bire bir görüşmeden çok, bir okulun
+bütününü düşünen bir planlama var.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2017/07/15/22/07/library-2507902_1280.jpg" alt="Yüksek tavanlı tarihi kütüphane salonu"></div>
+<div class="postitem__b"><span class="cat">Meslek</span>
+<h3>RAM Nedir, Ne İş Yapar?</h3><p>Rehberlik ve Araştırma Merkezi (RAM), bir PDR öğrencisinin hem staj döneminde hem de mezuniyet sonrasında en çok karşılaşacağı kurumlardan biri; ama adı çoğu adaya bir şey ifade etmiyor. Okul rehberlik servisinden farkı, tek bir okulun değil bir bölgenin ihtiyacına bakması. Bu yazı RAM'ın ne yaptığını ve staj yeri seçerken neden listeye alınması gerektiğini anlatıyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>RAM'lar, il ve ilçelerde çalışan ve okullardaki rehberlik hizmetlerinin koordinasyonunu üstlenen MEB
+kurumları. Çerçeveleri MEB Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği'nde (14.08.2020) tanımlı. <span class="badge">Olası</span></p>
+<p>Bir PDR öğrencisi RAM'la iki şekilde karşılaşıyor: staj döneminde ve mezuniyet sonrası bir çalışma alanı olarak.
+Okul rehberlik servisinden farkı, tek bir okulun değil bir bölgenin ihtiyacına bakıyor olması.</p>
+<p>Staj yerinizi seçerken RAM'ı listeye almak, alanın kurumsal tarafını görmek açısından değerli. Okulda
+göremediğiniz süreçleri burada görüyorsunuz.</p>
+<p>Ayrıca RAM deneyimi, mezuniyet sonrası hangi kola gideceğinize karar verirken işe yarıyor: okul rehberliğiyle kurum düzeyindeki çalışmanın günlük ritmi birbirinden oldukça farklı. <span class="badge badge--v">Varsayım</span></p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2015/09/05/07/28/writing-923882_1280.jpg" alt="Deftere el yazısıyla not alan bir kişi"></div>
+<div class="postitem__b"><span class="cat">Meslek</span>
+<h3>Yardım Mesleklerinde Tükenmişlik: Baştan Bilinmesi Gerekenler</h3><p>Tükenmişlik ve eşduyum yorgunluğu, alanın gizlemediği ama tercih döneminde neredeyse hiç konuşulmayan konular. Bunlar tek tek kişilerin dayanıksızlığıyla açıklanan durumlar değil; mesleğin yapısından doğan, üzerine ayrı bir literatür kurulmuş tanınmış riskler. Bu yazı, riski görünür kılmayı ve onunla baş etmenin öğrenilebilir bir beceri olduğunu anlatmayı amaçlıyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Tükenmişlik ve eşduyum yorgunluğu, üzerine ayrı bir literatür kurulmuş yerleşik kavramlar. Yani bu, tek tek
+kişilerin dayanıksızlığıyla açıklanan bir durum değil; mesleğin yapısından doğan tanınmış bir risk.
+<span class="badge">Olası</span></p>
+<p>Adaya söylenmesi gereken şey şu: bu risk bölümü seçmemek için bir sebep değil, ama görmezden gelinecek bir
+ayrıntı da değil. Alan bunu bir meslek riski olarak tanıdığı için, onunla baş etmenin yolları da eğitimin
+parçası — süpervizyon, sınır koyma, kayıt tutma disiplini.</p>
+<p>Bu beceriler kendiliğinden gelmiyor; öğreniliyor. Bunu bilerek girmek, dördüncü yılda şaşırmaktan daha iyi.</p>
+<p>Bir de şu var: tükenmişliği konuşmak, mesleği sevmemek anlamına gelmiyor. Tam tersine, uzun süre bu işi yapabilen kişilerin ortak özelliği riski erken tanımış olmaları. <span class="badge badge--v">Varsayım</span></p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2016/11/19/15/18/woman-1839798_1280.jpg" alt="Kütüphanede koltukta oturup kitap okuyan bir kadın"></div>
+<div class="postitem__b"><span class="cat">Meslek</span>
+<h3>Süpervizyon Nedir, Neden Bu Kadar Önemseniyor?</h3><p>Yeni başlayan birinin kendi hatasını fark etmesi çok zordur; süpervizyon tam olarak bu boşluğu kapatmak için var. Yaptığınız görüşmenin daha deneyimli biri tarafından gözden geçirilmesi, lisans düzeyindeki uygulama derslerinin merkezinde yer alıyor. Amacı not vermek değil, görünmeyeni göstermek: nerede erken konuştuğunuzu, hangi soruyu sormaktan kaçındığınızı.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Süpervizyon, yaptığınız görüşmenin daha deneyimli biri tarafından gözden geçirilmesi. Lisans düzeyinde
+uygulama derslerinin merkezinde bu yer alıyor; kayıt alınıyor, birlikte dinleniyor, konuşuluyor.
+<span class="badge">Olası</span></p>
+<p>Amacı not vermek değil, görünmeyeni göstermek: nerede erken konuştunuz, nerede kendi kaygınızı görüşmeye
+taşıdınız, hangi soruyu sormaktan kaçındınız.</p>
+<p>Bu yüzden süpervizyonun rahatsız edici gelmesi normal ve iyiye işaret. Rahatsız etmiyorsa, muhtemelen yeterince
+yakından bakılmıyordur.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2014/08/08/21/03/bookshelf-413705_1280.jpg" alt="Ahşap kitaplık rafları"></div>
+<div class="postitem__b"><span class="cat">Etik</span>
+<h3>Psikolojik Testler: Telif Ve Yetki Meselesi</h3><p>“İnternette bir test buldum, uygulasam olur mu?” sorusunun cevabı iki ayrı sebeple hayır. Birincisi telif: yaygın kullanılan ölçeklerin çoğu telif korumalı ve Türkçe uyarlamalarının da hak sahipleri var. İkincisi yetki ve eğitim: bir ölçeğin uygulanması kadar yorumlanması da eğitim gerektiriyor. Bu yazı, sitedeki karar aracının neden bilinçli olarak bir ölçek olmadığını da açıklıyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Birinci sebep telif: yaygın kullanılan ölçeklerin çoğu telif korumalı ve Türkçe uyarlamalarının da hak
+sahipleri var. İzinsiz çoğaltmak ve yayımlamak hukuka aykırı. <span class="badge">Olası</span></p>
+<p>İkinci sebep yetki ve eğitim: bir ölçeğin uygulanması kadar yorumlanması da eğitim gerektiriyor. Geçerliği ve
+güvenirliği bilinmeyen ya da eğitimsiz uygulanan bir ölçek, bilgi değil yanlış bilgi üretir.</p>
+<p>Bu yüzden bu sitedeki karar destek aracı bilinçli olarak bir ölçek değil: puan vermiyor, seviye belirlemiyor,
+tanı ima etmiyor. Yaptığı tek şey, seçimlerinizin karşısına kaynaklı bilgiyi koymak.</p>
+<p>Öğrenci için pratik sonuç şu: staj döneminde bir ölçek uygulamanız istenirse, bunun hangi izinle ve hangi süpervizyon altında yapıldığını sormak sizin hakkınız. Sorumluluk uygulayana da ait.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2024/01/10/16/20/woman-8499932_1280.jpg" alt="Çalışma masasında not alan bir kadın"></div>
+<div class="postitem__b"><span class="cat">Etik</span>
+<h3>Danışan Mahremiyeti Ve KVKK: Okulda Sınırlar Nerede Başlar?</h3><p>Bir okul rehberlik servisinde tutulan görüşme kayıtları, kişisel veri hukukunun kapsamındadır. Kaydın nerede tutulduğu, kime açık olduğu, ne kadar saklandığı ve hangi durumlarda paylaşıldığı önceden belirlenmiş olmalı. Mahremiyetin en sık ihlal edildiği yer, resmî kayıtlar değil gündelik konuşmalar; ve öğrenci için bu güvence, servise gelip gelmeme kararını doğrudan etkiliyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>6698 sayılı Kişisel Verilerin Korunması Kanunu, kişisel verinin işlenmesini kurallara bağlıyor; sağlık ve
+benzeri veriler için daha katı bir çerçeve öngörüyor. Okulda tutulan görüşme kayıtları bu kapsamda değerlendiriliyor.
+<span class="badge">Olası</span></p>
+<p>Pratikte bunun anlamı: kaydın nerede tutulduğu, kimin eriştiği, ne kadar süreyle saklandığı ve hangi durumlarda
+paylaşıldığı önceden belirlenmiş olmalı. “Öğretmenler odasında konuşulan” bir bilgi, mahremiyetin ihlal edildiği
+en yaygın noktalardan biri.</p>
+<p>Öğrenci için bu güvence, servise gelip gelmeme kararını doğrudan etkiliyor. Yani mahremiyet yalnızca hukuki bir
+yükümlülük değil, mesleğin çalışabilmesinin şartı.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2016/03/26/22/21/books-1281581_1280.jpg" alt="Kütüphane rafında sıralanmış kitaplar"></div>
+<div class="postitem__b"><span class="cat">Bilgi Hijyeni</span>
+<h3>İnternetteki PDR Bilgisinin Tarihine Bakmayı Öğrenin</h3><p>Bu alanda en işe yarar alışkanlık, bir yazıyı okumadan önce tarihine bakmak. Sebebi basit: PDR mezununun yetkilerini belirleyen mevzuat son yıllarda üst üste değişti ve bundan önce yazılmış içeriklerin bir kısmı artık geçersiz bir düzeni anlatıyor. Bu yazı, bir kaynağın hâlâ geçerli olup olmadığını anlamak için üç adımlık basit bir kontrol öneriyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Sebep basit: PDR mezununun yetkilerini belirleyen mevzuat son yıllarda üst üste değişti. 2022'deki Danıştay
+kararı, 2025'teki iki yönetmelik ve 2026'daki sınav sistemi değişikliği, bundan önce yazılmış içeriklerin bir
+kısmını geçersiz kıldı.</p>
+<p>Üç kontrol yeterli: yazının tarihi var mı, hangi mevzuata dayanıyor, o mevzuat hâlâ yürürlükte mi. Tarihi
+olmayan bir yazı, ne kadar iyi yazılmış olursa olsun bu alanda güvenilir sayılmaz.</p>
+<p>Bu sitede her sayfanın altında son güncelleme tarihi, sayı içeren her cümlenin yanında veri tarihi olmasının
+sebebi de bu.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2016/02/06/06/45/school-1182584_1280.jpg" alt="Boş bir sınıfta sıralanmış öğrenci sandalyeleri"></div>
+<div class="postitem__b"><span class="cat">Veli</span>
+<h3>Çocuğum PDR Yazmak İstiyor: Veli Olarak Ne Bilmeliyim?</h3><p>Bu yazı aday için değil, tercih listesine PDR'yi yazdırmak isteyen bir gencin velisi için. Üç şeyin bilinmesi gerekiyor: mezunun aldığı unvanın ne olduğu, bölümün ölçeğiyle atama kontenjanı arasındaki fark ve bu bölümün ne tür bir öğrenci için uygun olduğu. Amaç çocuğu ikna etmek ya da vazgeçirmek değil; konuşmayı doğru eksene oturtmak.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Bilinmesi gereken ilk şey unvan: PDR mezunu psikolog değil, Psikolojik Danışman oluyor. Bu, kötü bir haber
+değil; sadece farklı bir meslek. <span class="badge badge--k">Kesin</span></p>
+<p>İkincisi ölçek: bölüme yılda yaklaşık üç bin kişi giriyor, son dönemde MEB'in Rehberlik branşına ayırdığı kadro
+377'ydi. Atanma bir ihtimal; ailenin çocuğuyla konuşması gereken asıl konu, ihtimalin gerçekleşmediği durumda ne
+yapılacağı. <span class="badge">Olası</span></p>
+<p>Üçüncüsü ise şu: bu bölüm, uzun vadeli plan yapabilen öğrenci için iyi; “şimdilik yazayım, sonra bakarız”
+diyen öğrenci için zor. Konuşmayı bu eksene oturtmak, tercih listesini birlikte doldurmaktan daha yararlı.</p></div></details></div>
+</article><article class="postitem">
+<div class="postitem__img"><img src="https://cdn.pixabay.com/photo/2015/08/06/13/43/spiral-staircase-877834_1280.jpg" alt="Yukarı doğru uzanan döner merdiven"></div>
+<div class="postitem__b"><span class="cat">Tercih</span>
+<h3>“En İyi PDR Üniversitesi” Diye Bir Şey Var Mı?</h3><p>Bu soru çok sık soruluyor ama sorulduğu biçimde cevaplanamıyor. PDR programlarının çerçevesi büyük ölçüde ortak olduğu için farkı yaratan şey programın adı değil; öğretim üyesi kadrosu, uygulama derslerinin nasıl yürütüldüğü, süpervizyonun ciddiye alınıp alınmadığı ve staj yapılacak kurumlara erişim. Bu yazı, sıralama listesi yerine sorulması gereken soruyu öneriyor.</p>
+<details><summary>Yazının Tamamını Okuyun</summary><div class="postitem__more"><p>Sebebi şu: PDR programlarının çerçevesi büyük ölçüde ortak. Farkı yaratan şey programın adı değil; öğretim
+üyesi kadrosu, uygulama derslerinin nasıl yürütüldüğü, süpervizyonun ciddiye alınıp alınmadığı ve staj yapılacak
+kurumlara erişim. <span class="badge badge--v">Varsayım</span></p>
+<p>Bunlar sıralama listelerinde görünmüyor; ama üniversitenin kendi sayfasındaki ders kataloğunda, bölümün
+öğretim üyesi listesinde ve varsa mezun deneyimlerinde görünüyor.</p>
+<p>Daha yararlı soru şu: “Bu programda üçüncü sınıf uygulaması nasıl yürüyor?” Bu soruyu cevaplayabildiğiniz
+program, sıralamada nerede olursa olsun sizin için daha iyi bir seçenek.</p></div></details></div>
+</article>
+</div>
+<p class="stamp">Toplam 16 yazı · Kaynaklı ve güven etiketli · Son güncelleme 24 Ağustos 2026</p>
+</div></div><div class="page" id="hakkimda" data-title="Hakkımda">
+<div class="phead"><div class="wrap"><div class="crumb"><a href="#ev" data-go="ev">Ana Sayfa</a><span>/</span><strong style="color:var(--ink)">Şeyma Aktaş</strong></div><h1>Şeyma Aktaş</h1><p class="lede">Psikolojik Danışman · Rehberlik ve Psikolojik Danışmanlık lisans mezunu</p></div></div>
+<div class="wrap"><div class="layout"><article class="article">
+
+<figure class="figfull"><img src="https://cdn.pixabay.com/photo/2016/02/06/06/45/school-1182584_1280.jpg" alt="Boş bir sınıfta sıralanmış öğrenci sandalyeleri"><figcaption>Okul rehberlik servisi, psikolojik danışmanın çalıştığı temel alanlardan biridir.</figcaption></figure>
+
+<h2>Özgeçmiş</h2>
+<p>Samsun doğumluyum. Lisans öğrenimimi Amasya Üniversitesi Eğitim Fakültesi Rehberlik ve Psikolojik Danışmanlık
+programında tamamladım ve mezuniyetimle birlikte Psikolojik Danışman unvanını kazandım. Lisans sürecinde uygulama
+ve staj çalışmalarımı Millî Eğitim Bakanlığı'na bağlı okullarda ve rehberlik araştırma merkezinde yürüttüm; bu
+dönemde okul psikolojik danışmanlığının işleyişini, rehberlik servisinin kurumsal çerçevesini ve alanın mevzuata
+dayalı sınırlarını yerinde gözleme imkânı buldum.</p>
+<p>Bu siteyi, tercih döneminde kendimin ulaşamadığı bilgiyi bir araya getirmek amacıyla kurdum: Rehberlik ve
+Psikolojik Danışmanlık programını değerlendiren adayların, mesleğin gerçek koşullarını resmî kaynaklara dayalı ve
+tarihlendirilmiş biçimde görebilmesi için.</p>
+
+<div class="pull">Bu sitenin amacı ikna etmek değil; adayın kendi kararını daha az eksik bilgiyle vermesini
+sağlamak.</div>
+
+<h2>Neden Bu Siteyi Yazıyorum</h2>
+<p>Tercih döneminde bölüm hakkında okuduğum yazıların çoğu ya çok iyimserdi ya da tamamen caydırıcı. İkisinin de
+ortak eksiği aynıydı: kaynak göstermiyorlardı ve ne zaman yazıldıkları belli değildi. Dört yıl sonra, o yazıların
+bir kısmının zaten geçerliliğini yitirmiş bir düzeni anlattığını gördüm.</p>
+<p>Buradaki içeriklerin tamamı bu eksiği kapatmak üzere kurgulandı. Bir cümle mevzuata dayanıyorsa hangi kanuna ya
+da yönetmeliğe dayandığı yazılı; ikincil bir kaynaktan derlenmişse doğrulanması gerektiği belirtiliyor; benim
+deneyimimden geliyorsa yorum olduğu açıkça işaretleniyor.</p>
+
+<div class="figsplit"><img src="https://cdn.pixabay.com/photo/2015/05/31/15/14/woman-792162_1280.jpg" alt="Not defterine yazan bir el"><img src="https://cdn.pixabay.com/photo/2015/09/05/07/28/writing-923882_1280.jpg" alt="Deftere el yazısıyla not alan bir kişi"></div>
+
+<h2>Çalışma İlkelerim</h2>
+<div class="g2" style="margin:24px 0">
+  <div class="card card--brand"><span class="card__k">Kaynak</span><h3>Her İddia Etiketli</h3>
+  <p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanan, <span class="badge">Olası</span> ikincil
+  kaynaktan derlenip doğrulanması gereken, <span class="badge badge--v">Varsayım</span> deneyime dayalı yorum
+  anlamına gelir. Sayı içeren her cümlenin yanında veri tarihi vardır.</p></div>
+  <div class="card card--danger"><span class="card__k">Sınır</span><h3>Neyi Yanıtlayamam</h3>
+  <p>Kişisel bir psikolojik durum hakkında değerlendirme yapamam; mesaj üzerinden danışmanlık, terapi ya da
+  yönlendirme dışında görüş veremem. Bu tür sorular için bir hekime veya yetkili bir ruh sağlığı uzmanına başvurun.</p></div>
+</div>
+
+<h2>İletişim</h2>
+<p>Bölüm ve tercih süreciyle ilgili sorular için Instagram üzerinden yazabilirsiniz. Site üzerinde iletişim formu,
+üyelik veya randevu sistemi bulunmamaktadır. Yanıtlar mesai düzenine göre gecikebilir; acil durumlar için uygun bir
+kanal değildir.</p>
+<div class="btnrow"><a class="btn" href="https://instagram.com/seymaaktass_" target="_blank" rel="noopener">Instagram Üzerinden Soru Yazın · @seymaaktass_</a></div>
+
+<h2>Gizlilik Ve Veri</h2>
+<p>Bu sitede iletişim formu, üyelik ve yorum bölümü yoktur. Ziyaretçi istatistikleri çerezsiz ve kişi bazlı olmayan
+bir araçla tutulur. Karar destek aracındaki yanıtlar tarayıcınızdan çıkmaz. 6698 sayılı Kişisel Verilerin Korunması
+Kanunu kapsamındaki haklarınız için Instagram üzerinden iletişime geçebilirsiniz.</p>
+<p class="stamp">Son güncelleme 24 Ağustos 2026</p>
+</article><aside class="aside"><div class="asidebox"><h4>PDR Rehberi</h4><ul class="asidenav"><li><a href="#beklenti" data-go="beklenti">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans">Yüksek Lisans Yol Ayrımı</a></li></ul></div><div class="asidebox"><h4>Referans</h4><ul class="asidenav"><li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li><li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li><li><a href="#yazilar" data-go="yazilar">Yazılar</a></li></ul></div><div class="asidebox"><h4>Güven Etiketleri</h4><p><span class="badge badge--k">Kesin</span> mevzuat metnine dayanır.</p><p style="margin-top:8px"><span class="badge">Olası</span> ikincil kaynaktan derlenmiştir, doğrulanmalıdır.</p><p style="margin-top:8px"><span class="badge badge--v">Varsayım</span> deneyime dayalı yorumdur.</p></div></aside></div></div></div>
+</main>
+<div class="crisis"><div class="wrap crisis__in">
+  <span class="crisis__k">Acil durum</span>
+  <span class="crisis__t">Bu site acil durumlar için uygun bir kanal değildir.
+  <a href="tel:112">112</a> Acil · <a href="tel:183">183</a> Sosyal Destek Hattı ·
+  <a href="tel:155">155</a> Polis İhbar. Kendinize ya da bir başkasına zarar verme düşünceniz varsa
+  en yakın acil servise başvurun.</span>
+</div></div>
+<footer><div class="wrap">
+  <div class="fg">
+    <div>
+      <div class="flogo"><span class="logo__m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1z" fill="currentColor" stroke="none"/></svg></span>
+      <span><span class="logo__n">Şeyma Aktaş</span><span class="logo__r">Psikolojik Danışman</span></span></div>
+      <p>Rehberlik ve Psikolojik Danışmanlık bölümünü değerlendirenler için kaynaklı, güncel ve tarihlendirilmiş
+      bilgilendirme. Bu sitede terapi, tanı, tedavi veya danışmanlık hizmeti sunulmaz.</p>
+    </div>
+    <div><h4>PDR Rehberi</h4><ul class="fnav"><li><a href="#beklenti" data-go="beklenti">Beklentiler Ve Gerçekler</a></li><li><a href="#dortyil" data-go="dortyil">Dört Yıl Ne Okuyorsun</a></li><li><a href="#kariyer" data-go="kariyer">Kariyer Haritası — Beş Kol</a></li><li><a href="#yukseklisans" data-go="yukseklisans">Yüksek Lisans Yol Ayrımı</a></li></ul></div>
+    <div><h4>Sayfalar</h4><ul class="fnav">
+      <li><a href="#unvanlar" data-go="unvanlar">Unvanlar Ve Yetkiler Karşılaştırması</a></li>
+      <li><a href="#arac" data-go="arac">Karar Destek Aracı</a></li>
+      <li><a href="#yazilar" data-go="yazilar">Yazılar</a></li>
+      <li><a href="#hakkimda" data-go="hakkimda">Hakkımda</a></li>
+    </ul></div>
+    <div><h4>İletişim</h4>
+      <p style="margin-bottom:18px">Tek kanal Instagram. Site üzerinde form veya randevu sistemi yoktur.</p>
+      <a class="ig" href="https://instagram.com/seymaaktass_" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg> @seymaaktass_</a>
+    </div>
+  </div>
+  <div class="fbot">
+    <p>Bu sitedeki içerikler eğitim ve bilgilendirme amaçlıdır; tıbbi veya psikolojik bir değerlendirme, tanı ya da
+    tedavi niteliği taşımaz ve kişiye özel profesyonel görüşün yerine geçmez. Mevzuat özetleri hukuki görüş değildir;
+    karar vermeden önce Resmî Gazete, YÖK, ÖSYM ve MEB kaynaklarından doğrulayın.</p>
+    <p style="margin-top:1em">Görseller Pixabay İçerik Lisansı kapsamında kullanılmıştır. Amblem özgün çizimdir.</p>
+    <p style="margin-top:1.2em">© 2026 Şeyma Aktaş · Psikolojik Danışman</p>
+  </div>
+</div></footer>
+<script>
+(function(){
+  "use strict";
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  var items=[].slice.call(document.querySelectorAll('.nav__item'));
+  var desktop=function(){return window.matchMedia('(min-width:1081px)').matches;};
+
+  if(burger&&nav){
+    burger.addEventListener('click',function(e){
+      e.stopPropagation();
+      var open=nav.classList.toggle('is-open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+  items.forEach(function(item){
+    var btn=item.querySelector('.nav__btn');
+    if(!btn) return;
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      var open=item.classList.contains('is-open');
+      items.forEach(function(i){i.classList.remove('is-open');
+        var b=i.querySelector('.nav__btn'); if(b) b.setAttribute('aria-expanded','false');});
+      if(!open){item.classList.add('is-open');btn.setAttribute('aria-expanded','true');}
+    });
+    item.addEventListener('mouseenter',function(){if(desktop())item.classList.add('is-open');});
+    item.addEventListener('mouseleave',function(){if(desktop())item.classList.remove('is-open');});
+  });
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.nav')) return;
+    items.forEach(function(i){i.classList.remove('is-open');});
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Escape') return;
+    items.forEach(function(i){i.classList.remove('is-open');});
+    if(nav){nav.classList.remove('is-open'); if(burger) burger.setAttribute('aria-expanded','false');}
+  });
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var pages=[].slice.call(document.querySelectorAll('.page'));
+  var navlinks=[].slice.call(document.querySelectorAll('.nav a[data-go], .nav__menu a[data-go]'));
+  var nav=document.getElementById('nav');
+  var grpItem=document.querySelector('.nav__item');
+  var REHBER=['beklenti','dortyil','kariyer','yukseklisans'];
+
+  function go(id,push){
+    var t=document.getElementById(id);
+    if(!t||!t.classList.contains('page')) t=document.getElementById('ev');
+    pages.forEach(function(p){p.classList.toggle('is-on',p===t);});
+    navlinks.forEach(function(a){a.classList.toggle('is-active',a.dataset.go===t.id);});
+    [].forEach.call(document.querySelectorAll('.asidenav a[data-go]'),function(a){
+      a.classList.toggle('is-active',a.dataset.go===t.id);});
+    if(grpItem) grpItem.classList.toggle('is-active',REHBER.indexOf(t.id)>-1);
+    document.title=t.dataset.title+' — Şeyma Aktaş | Psikolojik Danışman';
+    if(nav) nav.classList.remove('is-open');
+    document.querySelectorAll('.nav__item').forEach(function(i){i.classList.remove('is-open');});
+    window.scrollTo(0,0);
+    if(push) history.replaceState(null,'','#'+t.id);
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-go]');
+    if(!el) return;
+    e.preventDefault(); e.stopPropagation();
+    go(el.dataset.go,true);
+  });
+  var start=(location.hash||'').replace('#','');
+  if(start) go(start,false);
+})();
+</script>
+<script>(function(){
+"use strict";
+/* ---------- Karar destek aracı ---------- */
+  var body = document.getElementById('toolBody');
+  if (!body) return;
+  var step = document.getElementById('toolStep');
+  var fill = document.getElementById('toolFill');
+
+  var Q = [
+    { q: "Mezuniyet sonrası ilk hedefin ne?",
+      a: { t: "Kamuya atanmak", k: "kamu", f: "Son KPSS döneminde MEB'in Rehberlik branşına ayırdığı kadro 377'ydi; aynı atamada toplam 15.000 sözleşmeli öğretmen alınmıştı. Bölüme yılda yaklaşık 3.000 kişi giriyor. Atanma bir plan değil, bir ihtimal — ikinci bir yola ihtiyacın var. (Veri tarihi 2026-08)" },
+      b: { t: "Özel sektörde çalışmak", k: "ozel", f: "Bu yol diplomayla açılıyor ve merkezî sınav gerektirmiyor. Ama seçici olan şey staj, referans ve mülakat. Yani hazırlık dört yıla yayılıyor, son yıla sıkışmıyor." } },
+    { q: "“Terapi yapmak istiyorum” cümlesi sana ne kadar yakın?",
+      a: { t: "Çok yakın — asıl istediğim bu", k: "klinik", f: "Bu kapı PDR lisansıyla değil, klinik psikoloji tezli yüksek lisansıyla açılıyor. Kendi adına ruhsatlı birim açma yetkisi klinik psikolog unvanına tanınmış durumda. Yani hedefin dört yıl değil, altı-yedi yıllık bir plan." },
+      b: { t: "Uzak — beni asıl ilgilendiren gelişim ve rehberlik", k: "rehberlik", f: "Bu, PDR lisansının tam merkezinde olan alan. Okul psikolojik danışmanlığı, gelişimsel ve önleyici çalışma diplomayla açılıyor." } },
+    { q: "Lisansüstü yapmayı düşünüyor musun?",
+      a: { t: "Evet, baştan planlıyorum", k: "yl", f: "O zaman ALES ve yabancı dil, dördüncü sınıfta değil erken başlanacak işler. Not ortalaması da kontenjanı dar programlarda ilk eleme kriteri oluyor — birinci sınıf notları dâhil." },
+      b: { t: "Hayır, lisansla yetinmeyi düşünüyorum", k: "lisans", f: "Bu tercih, kariyer haritasında klinik psikolog ve akademi kollarını kapatıyor. Açık kalan yollar: kamu ataması, özel okul rehberlik servisi, insan kaynakları ve kurum kadroları." } },
+    { q: "Bir insanın anlattığı ağır bir hikâyeyi eve götürmeden bırakabileceğini düşünüyor musun?",
+      a: { t: "Zorlanacağımı biliyorum", k: "yuk", f: "Bu dürüst bir cevap ve bölümü seçmene engel değil. Yardım mesleklerinde tükenmişlik ve eşduyum yorgunluğu üzerine ayrı bir literatür var; alan bunu bir meslek riski olarak tanıyor. Öğrenilebilir bir beceri, ama kendiliğinden gelmiyor." },
+      b: { t: "Sanırım ayırabilirim", k: "sinir", f: "Bunu üçüncü sınıftaki ilk gerçek görüşmeden sonra yeniden değerlendireceksin. O ana kadarki tahmin, tahmin olarak kalıyor." } },
+    { q: "“Psikolog” ve “psikolojik danışman” arasındaki farkı biliyor muydun?",
+      a: { t: "Aynı şey sanıyordum", k: "unvan", f: "Bunlar ayrı unvanlar. PDR mezununun resmî unvanı Psikolojik Danışman'dır. Fark, kimin ruhsatlı birim açabildiğini ve kimin okulda rehber öğretmen olabildiğini belirliyor. Tanı ve reçete ise her ikisine de kapalı; o yetki yalnızca hekimde." },
+      b: { t: "Biliyordum", k: "bilgili", f: "O zaman bir adım öteye: 1219 sayılı Kanun Ek Madde 13, klinik psikolog olma yolunu psikoloji lisansının yanı sıra PDR lisansına da açıyor. PDR'den klinik kapısı kapalı değil, sadece daha uzun." } },
+    { q: "Rehber öğretmenlik için psikoloji okuyup formasyon almayı düşünüyor musun?",
+      a: { t: "Evet, öyle bir plan duymuştum", k: "formasyon", f: "Bu plan artık geçerli değil. Danıştay'ın 2022 tarihli kararıyla, psikoloji mezunlarının pedagojik formasyonla Rehberlik alanına atanma yolu durduruldu. Rehber öğretmenlik fiilen PDR mezunlarına ait bir alan." },
+      b: { t: "Hayır", k: "-", f: "Doğru bilgi. Bu, internette hâlâ en yaygın dolaşan güncelliğini yitirmiş plan." } },
+    { q: "Dört yılın hangi kısmını daha çok isterdin?",
+      a: { t: "Kuram okumak, araştırma yapmak", k: "akademi", f: "Akademi kolu sana yakın. Yol: tezli yüksek lisans → doktora. ALES ve yabancı dil şartı var; uzun soluklu ama en öngörülebilir yollardan biri." },
+      b: { t: "İnsanlarla doğrudan çalışmak", k: "uygulama", f: "Bölümün üçüncü yılı senin için kırılma noktası olacak. İlk gerçek görüşme, kayıt ve süpervizyon orada başlıyor." } },
+    { q: "Kendi merkezini açmayı hayal ediyor musun?",
+      a: { t: "Evet", k: "merkez", f: "Üç ayrı kapı var ve karıştırılıyor: klinik psikoloji YL ile ruhsatlı sağlık birimi; aile danışmanlığı YL veya sertifikası ile aile danışma merkezi; MEB Özel Öğretim mevzuatı ile özel psikolojik danışma merkezi. 3 Ocak 2025 tarihli yönetmelik değişikliği bu üçüncü yolu PDR mezunlarına açtı." },
+      b: { t: "Hayır, kurumda çalışmak bana daha uygun", k: "kurum", f: "Bu, mezunların çoğunluğunun gittiği yol. Kamu ve özel sektörde kurum kadroları, serbest çalışmadan hem daha erişilebilir hem daha öngörülebilir." } },
+    { q: "Bu bölümü seçmeni en çok kim etkiliyor?",
+      a: { t: "Kendi kararım", k: "-", f: "O zaman kararın dayanağını yazılı hâle getir. Bu aracın sonunda çıkacak not tam olarak bunun için." },
+      b: { t: "Ailem ya da çevrem", k: "cevre", f: "Bu yaygın ve normal. Ama karar sende kalıyor: dört yılı ve sonrasındaki mesleği yaşayacak kişi sensin. Bu notu ailenle birlikte okumak, konuşmayı somut bir zemine taşıyabilir." } },
+    { q: "“Atanamazsam ne yaparım” sorusuna bugün bir cevabın var mı?",
+      a: { t: "Var", k: "-", f: "Bu, buradaki en belirleyici cevap. B planıyla giren öğrenci dört yılı ona göre geçiriyor — hangi dersi ciddiye alacağını, nerede staj yapacağını, ALES'e ne zaman başlayacağını biliyor." },
+      b: { t: "Yok", k: "bplan", f: "Bu, bölümü seçmemek için bir sebep değil; bir eksik. Tercih formunu doldurmadan önce kapatılabilir. Üç yerden birinde olabilir: özel sektör, lisansüstü üzerinden farklı bir yetki alanı, ya da diğer kamu kurumları." } }
+  ];
+
+  var SORU = {
+    klinik: "Klinik psikoloji yüksek lisansına başvuru şartları neler ve ALES'e ne zaman başlamalıyım?",
+    lisans: "Lisansla yetinirsem hangi kapılar açık kalıyor, bunu yazılı olarak listeledim mi?",
+    bplan: "Atanamazsam ne yapacağım? Bu soruya somut bir cevabım var mı?",
+    formasyon: "Rehber öğretmenlik hedefim varsa hangi bölüm doğrudan yol, hangisi değil?",
+    unvan: "Hedeflediğim işi hangi unvan yapabiliyor ve o unvan nasıl alınıyor?",
+    merkez: "Merkez açmak istiyorsam hangi mevzuatın kapısından geçeceğim — sağlık mı, eğitim mi?",
+    yuk: "Bu mesleğin duygusal yükünü taşımak için ne öğrenmem gerekiyor?",
+    kamu: "Son iki yılın atama kontenjanlarına MEB'in kendi duyurusundan baktım mı?",
+    akademi: "Akademi hedefliyorsam yabancı dil sınavını hangi yıl vereceğim?",
+    cevre: "Bu kararı ben mi veriyorum, yoksa benim adıma mı veriliyor?",
+    ozel: "Staj yapacağım kurumu bir referans ilişkisi olarak mı seçiyorum?",
+    yl: "Hangi yüksek lisans hangi kapıyı açıyor — üçünü ayırt edebiliyor muyum?"
+  };
+  var VARSAYILAN = [
+    "Bu sitedeki sayıların veri tarihine baktım mı? (2026-08)",
+    "Bölümün müfredatını tercih edeceğim üniversitenin kendi sayfasından okudum mu?",
+    "Kararımı en az bir PDR mezunuyla konuştum mu?"
+  ];
+
+  var i = 0, cevaplar = [], etiketler = [];
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  function soru() {
+    step.textContent = 'Soru ' + (i + 1) + ' / ' + Q.length;
+    fill.style.width = (i / Q.length * 100) + '%';
+    var q = Q[i];
+    body.innerHTML = '<p class="tool__q">' + esc(q.q) + '</p><div class="choices">' +
+      '<button class="choice" data-c="a"><b>A</b><span>' + esc(q.a.t) + '</span></button>' +
+      '<button class="choice" data-c="b"><b>B</b><span>' + esc(q.b.t) + '</span></button></div>';
+    [].forEach.call(body.querySelectorAll('.choice'), function (btn) {
+      btn.addEventListener('click', function () { sec(btn.dataset.c); });
+    });
+  }
+
+  function sec(h) {
+    var q = Q[i], s = q[h];
+    cevaplar.push({ q: q.q, a: s.t, f: s.f });
+    if (s.k && s.k !== '-') etiketler.push(s.k);
+    body.innerHTML = '<p class="tool__q">' + esc(q.q) + '</p>' +
+      '<p class="picked">Seçimin — ' + esc(s.t) + '</p>' +
+      '<div class="fact"><b>Bunun karşılığı</b><p>' + esc(s.f) + '</p></div>' +
+      '<div class="btnrow"><button class="btn" id="ileri">' + (i === Q.length - 1 ? 'Karar Notumu Oluştur' : 'Devam Et ve Sonraki Soruya Geç') + '</button></div>';
+    var ileri = document.getElementById('ileri');
+    ileri.addEventListener('click', function () { i++; if (i < Q.length) { soru(); } else { sonuc(); } });
+    ileri.focus();
+  }
+
+  function sonuc() {
+    step.textContent = 'Karar notu';
+    fill.style.width = '100%';
+    var sorular = [];
+    etiketler.forEach(function (k) { if (SORU[k] && sorular.indexOf(SORU[k]) === -1) sorular.push(SORU[k]); });
+    sorular = sorular.slice(0, 3);
+    var v = 0; while (sorular.length < 3) { sorular.push(VARSAYILAN[v++]); }
+    var html = '<p class="tool__q" style="margin-bottom:.4em">Karar notum</p>' +
+      '<p class="picked">' + new Date().toLocaleDateString('tr-TR', { year: 'numeric', month: 'long', day: 'numeric' }) +
+      ' — bu bir test sonucu değildir</p><ul class="rlist">';
+    cevaplar.forEach(function (c, n) {
+      html += '<li><span class="rq">' + String(n + 1).padStart(2, '0') + ' · ' + esc(c.q) + '</span>' +
+        '<span class="ra">' + esc(c.a) + '</span><span class="rf">' + esc(c.f) + '</span></li>';
+    });
+    html += '</ul><h3 style="margin-top:2em">Bu Yıl Netleştirmen Gereken Üç Soru</h3><ol class="olist">';
+    sorular.forEach(function (s) { html += '<li>' + esc(s) + '</li>'; });
+    html += '</ol><div class="btnrow"><button class="btn" id="yazdir">Karar Notunu Yazdır</button>' +
+      '<button class="btn btn--ghost" id="tekrar">Aracı Baştan Başlat</button></div>';
+    body.innerHTML = html;
+    document.getElementById('yazdir').addEventListener('click', function () { window.print(); });
+    document.getElementById('tekrar').addEventListener('click', function () { i = 0; cevaplar = []; etiketler = []; soru(); });
+  }
+
+  soru();
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var GORSEL = {"kutuphane": ["https://cdn.pixabay.com/photo/2017/07/15/22/07/library-2507902_1280.jpg", "Yüksek tavanlı tarihi kütüphane salonu"], "sinif": ["https://cdn.pixabay.com/photo/2012/02/22/20/08/classroom-15593_1280.jpg", "Derste not tutan üniversite öğrencileri"], "okul": ["https://cdn.pixabay.com/photo/2016/02/06/06/45/school-1182584_1280.jpg", "Boş bir sınıfta sıralanmış öğrenci sandalyeleri"], "kitaplik": ["https://cdn.pixabay.com/photo/2014/08/08/21/03/bookshelf-413705_1280.jpg", "Ahşap kitaplık rafları"], "merdiven": ["https://cdn.pixabay.com/photo/2015/08/06/13/43/spiral-staircase-877834_1280.jpg", "Yukarı doğru uzanan döner merdiven"], "okuyan": ["https://cdn.pixabay.com/photo/2016/11/19/15/18/woman-1839798_1280.jpg", "Kütüphanede koltukta oturup kitap okuyan bir kadın"], "kitaplar": ["https://cdn.pixabay.com/photo/2016/03/26/22/21/books-1281581_1280.jpg", "Kütüphane rafında sıralanmış kitaplar"], "yazi": ["https://cdn.pixabay.com/photo/2015/09/05/07/28/writing-923882_1280.jpg", "Deftere el yazısıyla not alan bir kişi"], "tabela": ["https://cdn.pixabay.com/photo/2020/06/12/20/33/new-year-5291766_1280.jpg", "Yol ayrımında farklı yönleri gösteren tabela"], "masa": ["https://cdn.pixabay.com/photo/2024/01/10/16/20/woman-8499932_1280.jpg", "Çalışma masasında not alan bir kadın"], "defter": ["https://cdn.pixabay.com/photo/2015/05/31/15/14/woman-792162_1280.jpg", "Not defterine yazan bir el"]};
+  var kutu = document.getElementById('yaziListesi');
+  if(!kutu) return;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function etiket(s){
+    return s.replace(/\[Kesin\]/g,'<span class="badge badge--k">Kesin</span>')
+            .replace(/\[Olası\]/g,'<span class="badge">Olası</span>')
+            .replace(/\[Varsayım\]/g,'<span class="badge badge--v">Varsayım</span>');
+  }
+  function govde(t){
+    if(!t) return '';
+    if(/<p[\s>]/i.test(t)) return etiket(t);            // zaten HTML
+    return t.split(/\n\s*\n/).map(function(p){
+      return '<p>'+etiket(esc(p.trim()).replace(/\n/g,' '))+'</p>';
+    }).join('');
+  }
+  function kart(y){
+    var g = GORSEL[y.gorsel] || GORSEL['kitaplar'];
+    return '<article class="postitem">'+
+      '<div class="postitem__img"><img src="'+g[0]+'" alt="'+esc(g[1])+'"></div>'+
+      '<div class="postitem__b"><span class="cat">'+esc(y.kategori)+'</span>'+
+      '<h3>'+esc(y.baslik)+'</h3><p>'+esc(y.ozet)+'</p>'+
+      '<details><summary>Yazının Tamamını Okuyun</summary>'+
+      '<div class="postitem__more">'+govde(y.icerik)+'</div></details></div></article>';
+  }
+  fetch('yazilar.json',{cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .then(function(d){
+      if(!d || !d.yazilar || !d.yazilar.length) return;
+      kutu.innerHTML = d.yazilar.map(kart).join('');
+      var s = document.querySelector('#yazilar .stamp');
+      if(s) s.textContent = 'Toplam ' + d.yazilar.length + ' yazı · Kaynaklı ve güven etiketli';
+    })
+    .catch(function(){ /* dosya yoksa sayfadaki hazır yazılar kalır */ });
+})();
+</script>
+</body>
+</html>

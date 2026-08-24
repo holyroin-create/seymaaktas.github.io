@@ -1,0 +1,86 @@
+# ============================================================
+#  Şeyma Aktaş — PDR Rehberi
+#  Pages CMS yapılandırma dosyası
+#
+#  Bu dosya, app.pagescms.org adresindeki yönetim panelinin
+#  hangi alanları göstereceğini belirler.
+#  DEĞİŞTİRMENİZ GEREKEN HİÇBİR SATIR YOK.
+#  Dosyayı olduğu gibi depo klasörünün en üstüne yükleyin.
+# ============================================================
+
+media: gorseller
+
+content:
+  - name: yazilar
+    label: Yazılar
+    type: file
+    path: yazilar.json
+    description: >
+      Sitedeki yazı listesi. Yeni yazı eklemek için aşağıdaki listenin altındaki
+      ekleme düğmesini kullanın. Kaydettiğinizde site birkaç dakika içinde güncellenir.
+    fields:
+      - name: yazilar
+        label: Yazı Listesi
+        type: object
+        list: true
+        fields:
+
+          - name: baslik
+            label: Yazı Başlığı
+            type: string
+            required: true
+            description: Her kelime büyük harfle başlamalıdır. Kısaltmalar (PDR, MEB, RAM) olduğu gibi kalır.
+
+          - name: kategori
+            label: Kategori
+            type: select
+            required: true
+            default: Mevzuat
+            options:
+              values:
+                - Mevzuat
+                - Kariyer
+                - Öğrencilik
+                - Meslek
+                - Etik
+                - Tercih
+                - Lisansüstü
+                - Veli
+                - Bilgi Hijyeni
+
+          - name: gorsel
+            label: Görsel
+            type: select
+            required: true
+            default: kitaplar
+            description: Yazının başında görünecek fotoğraf. Hepsi telifsizdir.
+            options:
+              values:
+                - { value: kutuphane, label: Kütüphane Salonu }
+                - { value: sinif,     label: Derslik ve Öğrenciler }
+                - { value: okul,      label: Boş Sınıf }
+                - { value: kitaplik,  label: Ahşap Kitaplık }
+                - { value: merdiven,  label: Döner Merdiven }
+                - { value: okuyan,    label: Kitap Okuyan Kişi }
+                - { value: kitaplar,  label: Kitap Rafı }
+                - { value: yazi,      label: Deftere Yazma }
+                - { value: tabela,    label: Yön Tabelası }
+                - { value: masa,      label: Çalışma Masası }
+                - { value: defter,    label: Not Defteri }
+
+          - name: ozet
+            label: Özet
+            type: text
+            required: true
+            description: >
+              Listede görünen bölüm. Üç ya da dört cümle yazın; yazının ne anlattığını ve
+              okuyucunun ne kazanacağını söyleyin. Önerilen uzunluk 250-450 karakter.
+
+          - name: icerik
+            label: Yazının Tamamı
+            type: text
+            required: true
+            description: >
+              Paragrafları alt alta yazın ve aralarına boş satır bırakın; site bunları
+              otomatik olarak paragraflara ayırır. Güven etiketi eklemek için satır sonuna
+              [Kesin], [Olası] veya [Varsayım] yazmanız yeterlidir.

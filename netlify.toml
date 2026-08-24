@@ -1,0 +1,45 @@
+# ============================================================
+#  Şeyma Aktaş — PDR Rehberi
+#  Netlify yapılandırma dosyası
+#  Bu dosyayı açmanıza veya değiştirmenize gerek yoktur.
+# ============================================================
+
+[build]
+  # Site derleme gerektirmez; dosyalar olduğu gibi yayınlanır.
+  publish = "."
+  command = ""
+
+# ---- Yazı dosyası her zaman taze çekilsin ----
+# Böylece panelden eklenen yazı, tarayıcı önbelleğine takılmadan görünür.
+[[headers]]
+  for = "/yazilar.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# ---- Ana sayfa da önbellekte takılı kalmasın ----
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# ---- Temel güvenlik başlıkları ----
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# ---- Kolaylık: siteniz.com/admin adresi paneli açsın ----
+[[redirects]]
+  from = "/admin"
+  to = "https://app.pagescms.org"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/panel"
+  to = "https://app.pagescms.org"
+  status = 302
+  force = true
